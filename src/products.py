@@ -24,7 +24,8 @@ SHOPS = {
 }
 
 # Products shown only in the shop (not under a guide): key -> heading per language. Their clickref is "<key>-<lang>".
-SHOP_ONLY = {"sekker": {"no": "Sekker og bagger", "en": "Backpacks and bags"}}
+SHOP_ONLY = {"sekker": {"no": "Sekker og bagger", "en": "Backpacks and bags"},
+             "nodutstyr": {"no": "Sikkerhet og nødutstyr", "en": "Safety and emergency gear"}}
 
 T = "https://www.tradeinn.com/trekkinn/en/"
 E = "https://www.tradeinn.com/techinn/en/"
@@ -262,6 +263,50 @@ PRODUCTS = {
           "Kraftige brodder som gir feste på blank is. Passer de fleste sko og støvler.",
           ("note", "Blank stålis uten snø er sterk, men glatt. Brodder gjør det tryggere å gå og bore."),
           img="https://www.fjellsport.no/assets/blobs/snowline-pro-result-eda631ef72.jpeg", price="577 kr", checked="2026-11-29"),
+    ],
+    "hodelykt-vinter": [
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/lykter-lamper/hodelykter/tikka-230017-214864-P481-3895", "Petzl Tikka",
+          "Klassisk, kompakt hodelykt på 350 lumen med bred, jevn stråle. Leveres med tre AAA-batterier og passer også Petzls oppladbare CORE-batteri.",
+          ("note", "Bruk litiumbatterier eller hold reservebatteriet varmt i en innerlomme når det er kaldt."),
+          img="https://www.fjellsport.no/assets/blobs/e061ab00-tikka-highres-42daec6e7d.jpeg", price="425 kr", checked="2026-11-29"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/lykter-lamper/hodelykter/black-diamond-spot-headlamp-black-P524-8828", "Black Diamond Spot",
+          "Opptil 450 lumen, flere lysmoduser og rødt lys. Går på AAA-batterier eller et oppladbart BD 1500-batteri som lades med USB-C (selges separat).",
+          ("note", "Dual-Fuel gjør at du kan bytte til vanlige batterier når det oppladbare er tomt."),
+          img="https://www.fjellsport.no/assets/blobs/620728-0002-spot-headlamp-black-01-d80514b82f.png", price="437 kr", checked="2026-11-29"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/lykter-lamper/hodelykter/silva-seek-420-stormy-sky-no-color-P478-2091", "Silva Seek 420",
+          "Kompakt hodelykt med tre lysstyrkenivåer, en ekstra lav modus for lang brenntid og rødt lys.",
+          ("note", "Rimelig reservelykt eller lykt til hverdagsbruk."),
+          img="https://www.fjellsport.no/assets/blobs/seek-420-stormy-sky-38550-main-6abce77628.jpeg", price="299 kr", checked="2026-11-29"),
+    ],
+    "nodutstyr": [
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/telt-sove/telt/bivibag-poseovertrekk/hilleberg-vindsack-2-rod", "Hilleberg Windsack 2",
+          "Vindsekk for to til tre personer med vanntett, silikonbelagt rygg og pustende, vannavvisende front. Kan også settes opp som vindskjerm i pauser.",
+          ("note", "Vindsekken er det viktigste nødutstyret når du må vente på hjelp eller været snur."),
+          img="https://www.fjellsport.no/assets/blobs/hilleberg-windsack-2-red-1ec85a6b79.jpeg", price="1 900 kr", checked="2026-11-29"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/telt-sove/telt/bivibag-poseovertrekk/pieps-bivy-solo-nocolour-P175-7902", "PIEPS Bivy Solo",
+          "Lett og kompakt nødoverpose for én person, i synlig gul farge.",
+          ("note", "Ligger fast i sekken og tar liten plass."),
+          img="https://www.fjellsport.no/assets/blobs/Bivy_Solo-4593556a00.png", price="907 kr", checked="2026-11-29"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/sikkerhet-beskyttelse/forstehjelp/urberg-first-aid-kit-wp-medium-red-P504-4191", "Urberg First Aid Kit WP Medium",
+          "Førstehjelpssett i vanntett pose med blant annet nødfolie, fløyte med kompass, flåttfjerner og multiverktøy.",
+          ("note", "Gå gjennom innholdet før turen og fyll på det du bruker."),
+          img="https://www.fjellsport.no/assets/blobs/pl12418-pc402-urberg-first-aid-kit-wp-medium-red-main-db5f725a1e.jpeg", price="269 kr", checked="2026-11-29"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/sikkerhet-beskyttelse/forstehjelp/urberg-heat-blanket-silver-P478-1949", "Urberg Heat Blanket",
+          "Isolerende teppe på 150 x 210 cm med aluminiumsfilm på den ene siden og festepunkt i hvert hjørne. Vekt 380 g.",
+          ("note", "Kraftigere enn en tynn nødfolie og kan også brukes som underlag i teltet."),
+          img="https://www.fjellsport.no/assets/blobs/pl12264-pc121-urberg-heat-blanket-silver-03-ce3d2bb5b5.jpeg", price="274 kr", checked="2026-11-29"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/sikkerhet-beskyttelse/skredutstyr/urberg-snow-shovelg2-navy-blazer-P500-8103", "Urberg Snow Shovel G2",
+          "Liten snøspade med avtagbart og justerbart skaft og T-håndtak.",
+          ("note", "Uten spade er det nesten umulig å grave snøhule eller le i snøen."),
+          img="https://www.fjellsport.no/assets/blobs/pl12332-pc537-urberg-snow-shovel-g2-navy-03-a39c9aac9f.jpeg", price="219 kr", checked="2026-11-29"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/lage-mat-spise/termoser/termos/stanley-the-legendary-classic-bottle-0-94-l-black-2-0-P481-7602", "Stanley Legendary Classic 0,94 l",
+          "Robust termos med lekkasjesikker vri-og-hell-kork og isolert lokk som fungerer som kopp.",
+          ("note", "Varm drikke er noe av det første som hjelper når kroppen blir kald."),
+          img="https://www.fjellsport.no/assets/blobs/web-png-square-thelegendaryclassicbottle1qt-black2-0-front-001e4a1ddf.png", price="599 kr", checked="2026-11-29"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/lage-mat-spise/termoser/termos/light-compact-0-35-l-16601-P200-1463", "Thermos Light & Compact 0,35 l",
+          "Liten termos i rustfritt stål. Thermos oppgir 12 timer varmt og 24 timer kaldt.",
+          ("note", "Lett nok til å ligge i sekken på hver tur."),
+          img="https://www.fjellsport.no/assets/blobs/thermos-light-compact-0-35-l-c4c520f1a9.jpeg", price="249 kr", checked="2026-11-29"),
     ],
     "julegaver-til-turfolk": [
         P("outnorth", "https://www.outnorth.com/no/varemerker/woolpower/woolpower-socks-400-black", "Woolpower Socks 400",
