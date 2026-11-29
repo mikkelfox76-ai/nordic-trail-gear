@@ -42,7 +42,8 @@ FJ_NO = dict(
 <aside class="next"><h2>Les videre</h2><ul>
 <li><a href="{P}/no/guider/pakkeliste-vintertur/">Pakkeliste for vintertur: dette skal i sekken</a></li>
 <li><a href="{P}/no/guider/uforutsett-natt-ute/">Natta du ikke planla</a></li>
-<li><a href="{P}/no/guider/snohule-i-snostorm/">Slik graver du en snøhule når uværet kommer</a></li></ul></aside>
+<li><a href="{P}/no/guider/snohule-i-snostorm/">Slik graver du en snøhule når uværet kommer</a></li>
+<li><a href="{P}/no/guider/fiskevettreglene-forklart/">Fiskevettreglene forklart, og trygt isfiske</a></li></ul></aside>
 <section class="sources"><h2>Kilder</h2><ul>''' + srcs(S3) + '''</ul><p class="note">Regelteksten er gjengitt fra DNT og Røde Kors. Forklaringene er våre egne og erstatter ikke kurs eller erfaring. Bilder og film er laget med KI og viser ikke virkelige hendelser.</p></section>'''))
 
 FJ_EN = dict(
@@ -68,7 +69,8 @@ FJ_EN = dict(
 <aside class="next"><h2>Read on</h2><ul>
 <li><a href="{P}/en/guides/winter-packing-list/">Winter packing list: what goes in the pack</a></li>
 <li><a href="{P}/en/guides/unplanned-night-out/">The night you didn't plan</a></li>
-<li><a href="{P}/en/guides/snow-cave-in-a-storm/">How to dig a snow cave when the storm hits</a></li></ul></aside>
+<li><a href="{P}/en/guides/snow-cave-in-a-storm/">How to dig a snow cave when the storm hits</a></li>
+<li><a href="{P}/en/guides/fishing-code-and-ice-safety/">The fishing code and ice safety</a></li></ul></aside>
 <section class="sources"><h2>Sources</h2><ul>''' + srcs(S3) + '''</ul><p class="note">The rule text follows DNT and the Red Cross. The explanations are our own and do not replace training or experience. Images and film are AI-generated and do not show real events.</p></section>'''))
 
 PK_NO = dict(

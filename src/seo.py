@@ -6,7 +6,7 @@ SEO = {
   no=("Hodelykt til vinter: slik velger du riktig | Nordic Trail Gear", "Hodelykt til vinter og mørketid: batteri som tåler kulde, lysstyrke og lyskjegle, betjening med votter, vekt og passform. Dette bør du se etter."),
   en=("Winter headlamp: what to look for | Nordic Trail Gear", "Choosing a winter headlamp: batteries that cope with cold, brightness and beam, controls you can use with gloves, weight and fit.")),
 "powerbank-kulde": dict(
-  no=("Powerbank i kulde: slik velger du | Nordic Trail Gear", "Powerbank i kulde leverer mindre strøm. Slik velger du kapasitet, vekt og tilkoblinger til vinterturen, og slik holder du batteriet varmt."),
+  no=("Powerbank som tåler kulde: dette funker | Nordic Trail Gear", "Hvorfor powerbanken går tom i kulda, og hvordan du får mer strøm ut av den på vintertur. Kapasitet i mAh forklart, og hvilke modeller vi anbefaler."),
   en=("Power bank in cold weather: how to choose | Nordic Trail Gear", "A power bank delivers less in cold weather. How to choose capacity, weight and ports for a winter trip, and how to keep the battery warm.")),
 "gps-klokke-tur": dict(
   no=("GPS-klokke til tur: dette bør du se etter | Nordic Trail Gear", "GPS-klokke til tur og fjell: batteritid, kart og navigasjon, satellittsystemer og betjening. Disse egenskapene betyr mest langt fra folk."),
@@ -30,7 +30,7 @@ SEO = {
   no=("Liggeunderlag og R-verdi: hvor mye trengs? | Nordic Trail Gear", "R-verdi på liggeunderlag forteller hvor godt det isolerer mot bakken. Hvor mye du trenger sommer og vinter, og hvilke typer underlag som finnes."),
   en=("Sleeping pad R-value: how much do you need? | Nordic Trail Gear", "The R-value of a sleeping pad tells you how well it insulates from the ground. How much you need in summer and winter, and the types of pad.")),
 "kikkert-tallene-forklart": dict(
-  no=("Kikkert: hva betyr tallene 8x42 og 10x50? | Nordic Trail Gear", "Hva betyr tallene på en kikkert? 8x42 eller 10x50: forstørrelse, objektiv og lysstyrke, synsfelt og tetthet forklart enkelt."),
+  no=("Kikkert tall forklart: hva betyr 8x42? | Nordic Trail Gear", "8x42, 10x50 eller 10x25? Første tall er forstørrelsen, andre er objektivet i mm. Slik velger du riktig kikkert til tur og jakt på 2 minutter."),
   en=("Binocular numbers explained: 8x42 vs 10x50 | Nordic Trail Gear", "What do the numbers on binoculars mean? 8x42 vs 10x50: magnification, objective size and brightness, field of view and sealing explained.")),
 "snohule-i-snostorm": dict(
   no=("Grave snøhule: steg for steg i uvær | Nordic Trail Gear", "Slik graver du en snøhule når uværet kommer. Steg for steg med film og tegninger: hvor du graver, hvordan hula bygges, og hvordan du holder varmen."),
@@ -50,4 +50,7 @@ SEO = {
 "vinter-tursko": dict(
   no=("Vinter tursko: varme, grep og passform | Nordic Trail Gear", "Vinter tursko: hvor mye isolasjon du trenger, membran og svette, grep på snø og is, og passform med tykke ullsokker. Dette bør du sjekke før du kjøper."),
   en=("Winter hiking shoes: warmth, grip, fit | Nordic Trail Gear", "Winter hiking shoes: how much insulation you need, membranes and sweat, grip on snow and ice, and fit with thick wool socks. What to check before buying.")),
+"fiskevettreglene-forklart": dict(
+  no=("Fiskevettreglene: 8 regler og isfiske | Nordic Trail Gear", "Fiskevettreglene forklart regel for regel, og trygt isfiske om vinteren: istykkelse, farlige steder, ispigger og hva du gjør om du går gjennom."),
+  en=("Ice fishing safety and the fishing code | Nordic Trail Gear", "Ice fishing safety: how thick the ice must be, where it is weak, what gear to bring and what to do if you fall through. Plus Norway's eight fishing rules.")),
 }
