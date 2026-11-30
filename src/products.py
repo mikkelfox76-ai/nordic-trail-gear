@@ -46,6 +46,8 @@ def P(shop, path, name, desc, say=None, src=None, img=None, price=None, checked=
     return dict(shop=shop, url=url, name=name, desc=desc, say=say, src=src, img=img, price=price, checked=checked, pick=pick, spec=spec)
 
 DBJ = "https://dbjourney.com/en-no/products/"
+B = "https://www.outnorth.com/no/herre/herresko/hverdagssko-herre/hverdagstursko-herre/forede-tursko-herre/"
+F = "https://www.fjellsport.no/assets/blobs/"
 DBI = "https://dbjourney.com/cdn/shop/files/"
 
 PRODUCTS = {
@@ -245,6 +247,38 @@ PRODUCTS = {
           "Tykke ullsokker med frotté i foten og 50 % merinoull, laget i Sverige. Gir mer isolasjon i en romslig vintersko.",
           ("note", "Sjekk at skoen fortsatt er romslig med tykke sokker. Trange sko kveler blodsirkulasjonen og blir kaldere, ikke varmere."),
           img="https://www.fjellsport.no/assets/blobs/woolpower-socks-400-black-749b863b38.jpeg", price="259 kr", checked="2026-11-30"),
+    ],
+    "beste-vintertursko": [
+        P("outnorth", B + "salomon-men-s-x-adventure-coldrush-waterproof-asphalt-black-alloy-FS627646", "Salomon X-Adventure Coldrush Waterproof",
+          "Lett, fôret og vanntett vintersko til aktiv bruk, rundt 450 g per sko. Vintersåle med grove knaster og støtte i sidene.",
+          ("note", "Isolasjonen dekker mellomfoten og tærne. Laget for å gå, ikke for å stå stille i timevis."),
+          img=F + "l47856000-0-gho-x-adventure-coldrush-7a4899e813.jpeg", checked="2026-11-30",
+          pick={"no": "Beste til aktiv tur", "en": "Best for active trips"}, spec={"no": "Fôret, vanntett, 450 g", "en": "Lined, waterproof, 450 g"}),
+        P("outnorth", B + "salomon-toundra-pro-cswp-black-black-magnet-12", "Salomon Toundra Pro CSWP",
+          "Høy vinterstøvel med aerogel-isolasjon, som gir mye varme for vekten. Salomon oppgir at den holder varmen ned mot -40 °C.",
+          ("note", "Temperaturanslaget forutsetter bevegelse. Til helt stillestående bruk i sterk kulde er en støvel med innerstøvel varmere."),
+          img=F + "salomon-men-s-toundra-pro-cswp-black-d0d6eed9ac.jpeg", checked="2026-11-30",
+          pick={"no": "Varm og lett", "en": "Warm and light"}, spec={"no": "Aerogel, oppgitt til -40 °C", "en": "Aerogel, rated to -40 °C"}),
+        P("outnorth", B + "sorel-men-s-caribou-boot-buff", "Sorel Caribou",
+          "Klassisk vinterstøvel med vanntett gummibunn, skaft i nubuck og uttakbar innerstøvel på 9 mm. Rundt 1 kg per støvel.",
+          ("note", "Ta ut innerstøvelen og tørk den luftig over natta, ikke på ovnen."),
+          img=F + "sorel-men-s-caribou-bruno-a7fcaac953.jpeg", checked="2026-11-30",
+          pick={"no": "Best til stillesitting", "en": "Best for sitting still"}, spec={"no": "Innerstøvel 9 mm, 1 048 g", "en": "9 mm liner, 1,048 g"}),
+        P("outnorth", B + "icebug-metro2-m-bugrip-black-14", "Icebug Metro2 BUGrip",
+          "Vintersko med 16 innebygde pigger i karbidstål, fleecefôr og glidelås på siden. Rundt 483 g per sko.",
+          ("note", "Piggene sliter på gulv og bilmatter. Til glatte veier og stier heller enn dyp snø."),
+          img=F + "Icebug-Metro2-M-Bugrip-Black-F13003-9-1-7bc3971b2b.jpeg", checked="2026-11-30",
+          pick={"no": "Best på is", "en": "Best on ice"}, spec={"no": "16 stålpigger, 483 g", "en": "16 steel studs, 483 g"}),
+        P("outnorth", B + "salomon-outsnap-cswp-black-ebony-gum1a-12", "Salomon Outsnap CSWP",
+          "Lett og vanntett sko med microfleece-fôr og vinterinnersåle, rundt 360 g per sko. Contagrip-såle med demping.",
+          ("note", "Lite isolasjon. Passer til milde vinterdager, byen og korte turer."),
+          img=F + "salomon-men-s-outsnap-cswp-black-ebony-gum-342aebaa0a.jpeg", price="1 195 kr", checked="2026-11-30",
+          pick={"no": "Lettest", "en": "Lightest"}, spec={"no": "360 g, microfleece", "en": "360 g, microfleece"}),
+        P("outnorth", B + "viking-constrictor-iii-boa-black-silver", "Viking Constrictor III Boa",
+          "Vanntett vinterstøvel med PrimaLoft Gold-isolasjon, aerogel-innersåle og BOA-hjul i stedet for lisser.",
+          ("note", "BOA-hjulet kan strammes med votter på. Unisex-størrelser."),
+          img=F + "viking-footwear-constrictor-iii-boa-black-silver-7b565f9710.png", checked="2026-11-30",
+          pick={"no": "Enklest med votter", "en": "Easiest with mittens"}, spec={"no": "PrimaLoft Gold, fôr 30 % ull", "en": "PrimaLoft Gold, 30% wool lining"}),
     ],
     "fiskevettreglene-forklart": [
         P("outnorth", "https://www.outnorth.com/no/varemerker/lundhags/lundhags-grip-ice-claw-pro-standard-P401-3189", "Lundhags Grip Ice Claw Pro",
