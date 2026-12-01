@@ -388,6 +388,24 @@ PRODUCTS = {
           img="https://www.fjellsport.no/assets/blobs/woolpower-full-zip-jacket-400-forest-green-1-eac35eaa00.jpeg", price="2 199 kr", checked="2026-11-30",
           pick={"no": "Over 1500 kr"}, spec={"no": "400 g/m² ullfrotté"}),
     ],
+    "ullundertoy-forklart": [
+        P("outnorth", "https://www.outnorth.com/no/varemerker/devold/devold-men-s-breeze-plus-merino-200-zip-neck-ink-FS716193", "Devold Breeze Plus Merino 200 Zip Neck",
+          "Undertrøye til herre i 100 % merinoull på 200 g/m², med høy krage og glidelås i halsen. Et lett innerste lag til aktive turer hele året.",
+          ("note", "Avslappet passform ifølge Outnorth. Vil du ha den tettsittende som innerste lag, kan det lønne seg å gå ned en størrelse."),
+          img=F + "go-183-240-b-950a-4c5d3d981f.jpeg"),
+        P("outnorth", "https://www.outnorth.com/no/varemerker/kari-traa/kari-traa-akle-ls-dgrey-245971", "Kari Traa Åkle LS",
+          "Langermet ulltrøye til dame i 100 % merinoull på 210 g/m² og 19,5 mikron, med jacquardstrikk og strekksoner for bevegelse.",
+          ("note", "Ren merino uten polyamid: myk og varm, men ta vare på den der sekkestroppene ligger."),
+          img=F + "Produktbilde-Kari-Traa-Akle-Dgrey-3961c86697.jpeg"),
+        P("outnorth", "https://www.outnorth.com/no/varemerker/brynje/brynje-classic-longs-sort", "Brynje Classic Longs",
+          "Unisex ullongs i 80 % merinoull og 20 % polyamid, 190 g/m² og 17,5 mikron. Polyamiden gir bedre slitestyrke enn ren ull.",
+          ("note", "Kan brukes både som innerste lag og som mellomlag. Laget i Europa."),
+          img=F + "brynje-men-s-classic-longs-black-0ad16065ec.jpeg"),
+        P("outnorth", "https://www.outnorth.com/no/varemerker/devold/devold-duo-active-merino-205-longs-wmn-raw-white-FS528230", "Devold Duo Active Merino 205 Longs",
+          "Ullongs til dame i to-lagsstrikk på 205 g/m²: merinoull med polyamid på utsiden og syntetisk Thermolite på innsiden, som flytter fukt bort fra huden.",
+          ("note", "Tåler maskinvask og tørketrommel ifølge Outnorth. Innsiden passer for deg som synes ull mot huden klør."),
+          img=F + "go-328-110-a-427a-28e4134e13.jpeg"),
+    ],
 }
 
 
