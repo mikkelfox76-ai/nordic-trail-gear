@@ -53,4 +53,10 @@ SEO = {
 "fiskevettreglene-forklart": dict(
   no=("Fiskevettreglene: 8 regler og isfiske | Nordic Trail Gear", "Fiskevettreglene forklart regel for regel, og trygt isfiske om vinteren: istykkelse, farlige steder, ispigger og hva du gjør om du går gjennom."),
   en=("Ice fishing safety and the fishing code | Nordic Trail Gear", "Ice fishing safety: how thick the ice must be, where it is weak, what gear to bring and what to do if you fall through. Plus Norway's eight fishing rules.")),
+"beste-vintertursko": dict(
+  no=("Tursko vinter: 6 beste til kulde og is | Nordic Trail Gear", "Tursko til vinter: vi sammenligner seks vintersko og -støvler til aktiv tur, kulde og glatt is. Dette skiller dem, med isolasjon, vekt og pigger."),
+  en=("Best winter hiking shoes: cold and ice | Nordic Trail Gear", "We compare six winter hiking shoes and boots for active trips, hard cold and icy trails: what sets them apart, with insulation, weight and studs.")),
+"ullundertoy-forklart": dict(
+  no=("Ullundertøy: tykkelse, merino og vask | Nordic Trail Gear", "Ullundertøy forklart: hva g/m² betyr, hvorfor merino ikke klør, ren ull eller blanding med polyamid, netting, passform og hvordan du vasker ull riktig."),
+  en=("Wool base layers: weight, merino, care | Nordic Trail Gear", "Wool base layers explained: what g/m² means, why merino does not itch, pure wool or nylon blends, mesh, fit, and how to wash wool the right way.")),
 }
