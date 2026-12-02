@@ -59,4 +59,7 @@ SEO = {
 "ullundertoy-forklart": dict(
   no=("Ullundertøy: tykkelse, merino og vask | Nordic Trail Gear", "Ullundertøy forklart: hva g/m² betyr, hvorfor merino ikke klør, ren ull eller blanding med polyamid, netting, passform og hvordan du vasker ull riktig."),
   en=("Wool base layers: weight, merino, care | Nordic Trail Gear", "Wool base layers explained: what g/m² means, why merino does not itch, pure wool or nylon blends, mesh, fit, and how to wash wool the right way.")),
+"isfiskeutstyr-nybegynnere": dict(
+  no=('Isfiskeutstyr for nybegynnere: 5 valg | Nordic Trail Gear', 'Isfiskeutstyr for nybegynnere: vi sammenligner isbor, pimpelsett, balansepilk, isøse og ispigger. Hvilken borstørrelse du trenger, og hva du bør kjøpe først.'),
+  en=('Ice fishing gear for beginners: 5 picks | Nordic Trail Gear', 'Ice fishing gear for beginners: we compare augers, jigging sets, balance jigs, ice scoops and ice picks. Which auger size you need, and what to buy first.')),
 }
