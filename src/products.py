@@ -420,7 +420,7 @@ PRODUCTS = {
         P("outnorth", "https://www.outnorth.com/no/turutstyr/fiskeutstyr/isfiske/balanspirk-2-pack-57413-P202-4050", "iFish Balanspirk 2-pack",
           "To balansepilker i ulike farger, laget særlig for abbor, men de tas også av røye og ørret. 65 mm lange og 21 g.",
           ("note", "Bytt farge når fisken er treg. Den ekstra pilken er greit å ha hvis du mister en."),
-          img=F + "ifish-balanspirk-2-pack-onecolour-90cc8dc76c.jpeg", checked="2026-12-02",
+          img=F + "ifish-balanspirk-2-pack-onecolour-90cc8dc76c.jpeg", price="121 kr", checked="2026-12-02",
           pick={"no": "Best til abbor", "en": "Best for perch"}, spec={"no": "2 stk, 65 mm, 21 g", "en": "2 pcs, 65 mm, 21 g"}),
         P("outnorth", "https://www.outnorth.com/no/turutstyr/fiskeutstyr/isfiske/viking-ispigger-isdubber", "iFish Isdubb Viking",
           "Ispigger med fløyte, som henges rundt halsen. Hjelper deg opp på isen igjen hvis du går gjennom.",
@@ -430,7 +430,7 @@ PRODUCTS = {
         P("outnorth", "https://www.outnorth.com/no/turutstyr/fiskeutstyr/fisketilbehor/royal-viking-isose-metall-medium", "iFish Royal Viking isøse metall",
           "Teleskopisk isøse i metall som fjerner sørpe og isbiter fra hullet. Særlig nyttig når det er mye snø på isen.",
           ("note", "Tøm hullet jevnlig, så det ikke fryser igjen mens du fisker."),
-          img=F + "ifish-royal-viking-isskopa-metal-e8a8b50fa2.jpeg"),
+          img=F + "ifish-royal-viking-isskopa-metal-e8a8b50fa2.jpeg", price="101 kr", checked="2026-12-02"),
     ],
 }
 
