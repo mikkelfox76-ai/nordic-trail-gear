@@ -62,4 +62,7 @@ SEO = {
 "isfiskeutstyr-nybegynnere": dict(
   no=('Isfiskeutstyr for nybegynnere: 5 valg | Nordic Trail Gear', 'Isfiskeutstyr for nybegynnere: vi sammenligner isbor, pimpelsett, balansepilk, isøse og ispigger. Hvilken borstørrelse du trenger, og hva du bør kjøpe først.'),
   en=('Ice fishing gear for beginners: 5 picks | Nordic Trail Gear', 'Ice fishing gear for beginners: we compare augers, jigging sets, balance jigs, ice scoops and ice picks. Which auger size you need, and what to buy first.')),
+"dunjakke-forklart": dict(
+  no=("Dunjakke: fyllkraft, fyllvekt og vask | Nordic Trail Gear", "Dunjakke forklart: hva fyllkraft (cuin) betyr, hvorfor fyllvekten avgjør varmen, 90/10 eller 80/20, dun eller syntetisk i fukt, og hvordan du vasker dun."),
+  en=("Down jackets explained: fill power, care | Nordic Trail Gear", "Down jackets explained: what fill power means, why fill weight decides warmth, 90/10 or 80/20, down or synthetic in the wet, and how to wash down.")),
 }
