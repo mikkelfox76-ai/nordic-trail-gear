@@ -443,6 +443,24 @@ PRODUCTS = {
           ("note", "Tøm hullet jevnlig, så det ikke fryser igjen mens du fisker."),
           img=F + "ifish-royal-viking-isskopa-metal-e8a8b50fa2.jpeg", price="101 kr", checked="2026-12-02"),
     ],
+    "dunjakke-forklart": [
+        P("outnorth", "https://www.outnorth.com/no/herre/herreklaer/herrejakker/dunjakker-herre/lette-dunjakker-herre/patagonia-ms-down-sweater-black-235511", "Patagonia Down Sweater (herre)",
+          "Lett dunjakke til herre med 800 fyllkraft RDS-sertifisert dun og ytterstoff i resirkulert ripstop-nylon. Veier 369 g og kan pakkes i sin egen lomme.",
+          ("note", "Fungerer både som mellomlag under skall og som ytterjakke på tørre dager."),
+          img="https://www.fjellsport.no/assets/blobs/patagonia-men-s-down-sweater-black-3543701871.jpeg", price="3 289 kr", checked="2026-12-03"),
+        P("outnorth", "https://www.outnorth.com/no/herre/herreklaer/herrejakker/vinterjakker-herre/norrona-men-s-femund-down700-zip-hood-m-s-caviar-black-FS616506", "Norrøna Femund Down700 Zip Hood (herre)",
+          "Mellomtykk dunjakke til herre med 700 fyllkraft resirkulert dun, isolert hette og litt lengre bakstykke. Veier 558 g.",
+          ("note", "Norrøna kaller den sin varmeste dunjakke til fottur og hverdag. Hetten justeres med én hånd."),
+          img="https://www.fjellsport.no/assets/blobs/2650-25-7718-packshot-f-c7dd87d832.jpeg", price="4 499 kr", checked="2026-12-03"),
+        P("outnorth", "https://www.outnorth.com/no/dame/dameklaer/damejakker/vinterjakker-dame/rab-microlight-pro-jacket-wmns-black-FS531018", "Rab Microlight Alpine Pro Jacket (dame)",
+          "Lett dunjakke til dame med 700 fyllkraft resirkulert dun som er vannavvisende behandlet, og ytterstoff i Pertex Quantum Pro.",
+          ("note", "Behandlet dun og et tett ytterstoff tåler litt fukt, men jakka er ikke vanntett. Ha et skall over i sludd og regn."),
+          img="https://www.fjellsport.no/assets/blobs/womens-alpine-pro-jacket-black-qdb-72-blk-9d16a549c1.jpeg"),
+        P("outnorth", "https://www.outnorth.com/no/dame/dameklaer/damejakker/vinterjakker-dame/kari-traa-women-s-evy-down-jacket-lily-FS710215", "Kari Traa Evy Down Jacket (dame)",
+          "Varm dunjakke til dame for hverdag og vinter, med 340 g fyll av 60 % dun og 40 % fjær (450 fyllkraft), justerbar hette og høy krage.",
+          ("note", "Mye fyll med lavere fyllkraft gir en varm jakke, men den blir tyngre og tar mer plass i sekken enn en lett turjakke."),
+          img="https://www.fjellsport.no/assets/blobs/623927-lily-product-1-f561a1aa83.png"),
+    ],
 }
 
 
