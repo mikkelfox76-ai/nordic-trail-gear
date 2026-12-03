@@ -121,7 +121,7 @@ ARTS = [
          ("How much you need", "As a rule of thumb, an R-value around 2 is enough in summer, while you should aim for 4 or more when sleeping on snow. If you sleep cold, go higher."),
          ("Types", "Foam pads are cheap and cannot puncture, but are thin. Inflatable pads are the most comfortable and pack smallest. Self-inflating pads sit in between."),
          ("Winter use", "Put a foam pad under the inflatable one. The R-values add up, and you still have insulation if the inflatable goes flat.")])),
- dict(cat=3, slug=dict(no="kikkert-tallene-forklart", en="binocular-numbers-explained"),
+ dict(cat=3, img="kikkert-vinter", slug=dict(no="kikkert-tallene-forklart", en="binocular-numbers-explained"),
   no=dict(title="Kikkert: tallene forklart",
    lead="8x42 eller 10x50? De to tallene forteller det meste om hvordan kikkerten oppfører seg.",
    short=["Første tall er forstørrelse, andre er objektivdiameter i millimeter.", "Høyere forstørrelse gir smalere synsfelt og mer risting.", "Større objektiv gir lysere bilde i skumring, men veier mer."],
