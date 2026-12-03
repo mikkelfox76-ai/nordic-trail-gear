@@ -452,7 +452,7 @@ PRODUCTS = {
           "Mellomtykk dunjakke til herre med 700 fyllkraft resirkulert dun, isolert hette og litt lengre bakstykke. Veier 558 g.",
           ("note", "Norrøna kaller den sin varmeste dunjakke til fottur og hverdag. Hetten justeres med én hånd."),
           img="https://www.fjellsport.no/assets/blobs/2650-25-7718-packshot-f-c7dd87d832.jpeg", price="4 499 kr", checked="2026-12-03"),
-        P("outnorth", "https://www.outnorth.com/no/dame/dameklaer/damejakker/vinterjakker-dame/rab-microlight-pro-jacket-wmns-black-FS531018", "Rab Microlight Pro Jacket (dame)",
+        P("outnorth", "https://www.outnorth.com/no/dame/dameklaer/damejakker/vinterjakker-dame/rab-microlight-pro-jacket-wmns-black-FS531018", "Rab Microlight Alpine Pro Jacket (dame)",
           "Lett dunjakke til dame med 700 fyllkraft resirkulert dun som er vannavvisende behandlet, og ytterstoff i Pertex Quantum Pro.",
           ("note", "Behandlet dun og et tett ytterstoff tåler litt fukt, men jakka er ikke vanntett. Ha et skall over i sludd og regn."),
           img="https://www.fjellsport.no/assets/blobs/womens-alpine-pro-jacket-black-qdb-72-blk-9d16a549c1.jpeg"),
