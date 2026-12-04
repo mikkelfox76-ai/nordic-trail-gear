@@ -65,4 +65,7 @@ SEO = {
 "dunjakke-forklart": dict(
   no=("Dunjakke: fyllkraft, fyllvekt og vask | Nordic Trail Gear", "Dunjakke forklart: hva fyllkraft (cuin) betyr, hvorfor fyllvekten avgjør varmen, 90/10 eller 80/20, dun eller syntetisk i fukt, og hvordan du vasker dun."),
   en=("Down jackets explained: fill power, care | Nordic Trail Gear", "Down jackets explained: what fill power means, why fill weight decides warmth, 90/10 or 80/20, down or synthetic in the wet, and how to wash down.")),
+"beste-ullundertoy-vinter": dict(
+  no=('Beste ullundertøy til vinter: 6 valg | Nordic Trail Gear', 'Beste ullundertøy til vinter: vi sammenligner seks trøyer og longs i merino og ullfrotté, tynne til aktive turer og tykke til isfiske og stillesitting.'),
+  en=('Wool base layers for winter: 6 picks | Nordic Trail Gear', 'Best wool base layers for winter: we compare six merino and wool-terry tops and long johns, from light ones for active trips to heavy ones for sitting still.')),
 }
