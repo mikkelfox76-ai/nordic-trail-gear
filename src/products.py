@@ -463,10 +463,10 @@ PRODUCTS = {
     ],
     "beste-ullundertoy-vinter": [
         P("outnorth", "https://www.outnorth.com/no/varemerker/aclima/aclima-lightwool-180-crewneck-ms-chocolate-plum-463864", "Aclima LightWool 180 Crewneck (herre)",
-          "Langermet undertrøye til herre i 100 % merinoull på 19,5 mikron, litt tettere strikket enn Aclimas tynneste LightWool. Et lett innerste lag til aktive turer hele året.",
+          "Langermet undertrøye til herre i 100 % merinoull på 180 g/m² og 19,5 mikron, litt tettere strikket enn Aclimas tynneste LightWool. Et lett innerste lag til aktive turer hele året.",
           ("note", "Ren merino er myk, men slites raskere der sekkestroppene ligger enn en ullblanding."),
           img=F + "aclima-men-s-lightwool-180-crewneck-chocolate-plum-549489a4cc.jpeg", price="1 159 kr", checked="2026-12-04",
-          pick={"no": "Best til aktiv tur", "en": "Best for active trips"}, spec={"no": "100 % merino, 19,5 mikron", "en": "100% merino, 19.5 micron"}),
+          pick={"no": "Best til aktiv tur", "en": "Best for active trips"}, spec={"no": "180 g/m², 100 % merino", "en": "180 g/m², 100% merino"}),
         P("outnorth", "https://www.outnorth.com/no/varemerker/woolpower/woolpower-zip-turtleneck-200-black", "Woolpower Zip Turtleneck 200",
           "Unisex ullfrotté-trøye på 200 g/m² med lav polokrage og kort glidelås. Rundstrikket uten langsgående sømmer, med frotté av merino og polyamid på innsiden og polyester på utsiden.",
           ("buyers", "Kjøperne hos Outnorth gir den 4,7 av 5 i 175 omtaler."),
