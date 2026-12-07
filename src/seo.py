@@ -68,4 +68,7 @@ SEO = {
 "beste-ullundertoy-vinter": dict(
   no=('Beste ullundertøy til vinter: 6 valg | Nordic Trail Gear', 'Beste ullundertøy til vinter: vi sammenligner seks trøyer og longs i merino og ullfrotté, tynne til aktive turer og tykke til isfiske og stillesitting.'),
   en=('Wool base layers for winter: 6 picks | Nordic Trail Gear', 'Best wool base layers for winter: we compare six merino and wool-terry tops and long johns, from light ones for active trips to heavy ones for sitting still.')),
+"hvor-tykk-ma-isen-vaere": dict(
+  no=("Hvor tykk må isen være? Tall og istyper | Nordic Trail Gear", "Hvor tykk må isen være? Minst 10 cm stålis for én person, mer for grupper og snøscooter. Slik skiller du stålis, sørpeis og våris, og slik måler du isen."),
+  en=("How thick must ice be to walk on? | Nordic Trail Gear", "How thick must ice be? At least 10 cm of black ice for one person, more for groups and snowmobiles. Black, slush and spring ice, and how to measure it.")),
 }
