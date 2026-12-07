@@ -519,6 +519,20 @@ PRODUCTS = {
           img=F + "craft-men-s-core-wool-merino-set-black-melange-0b2ea4ccc2.jpeg", checked="2026-12-07",
           pick={"no": "Best som sett", "en": "Best set"}, spec={"no": "Trøye + longs, 42 % ull", "en": "Top + bottoms, 42% wool"}),
     ],
+    "hvor-tykk-ma-isen-vaere": [
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/fiskeutstyr/fisketilbehor/royal-viking-x-150mm-70817-P206-5324", "iFish Royal Viking X 150mm",
+          "Manuelt isbor med 150 mm kutter og 60 cm spiral. Håndtaket justeres i fem posisjoner og gir en boredybde på 82 til 121 cm.",
+          ("note", "Et isbor er den sikreste måten å få et tall på istykkelsen. Bor prøvehull jevnlig utover, særlig ved skillelinjer."),
+          img="https://www.fjellsport.no/assets/blobs/ifish-royal-viking-x-150mm-onecolour-276b1d0126.jpeg", checked="2026-12-07"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/fiskeutstyr/isfiske/isdubb-48921-P201-0040", "Isvidda Isdubb",
+          "Ispigger med kraftige gummihåndtak som gir godt grep også når de er våte, justerbar nakkerem og fløyte.",
+          ("buyers", "Snitt 3,8 av 5 i 33 kundeomtaler hos Outnorth."),
+          img="https://www.fjellsport.no/assets/blobs/isvidda-isdubb-black-red-a8f6df1236.jpeg", checked="2026-12-07"),
+        P("outnorth", "https://www.outnorth.com/no/varemerker/snowline/chainsen-pro-brodder-snowline-45-48-sort", "Snowline Chainsen Pro",
+          "Kraftige brodder med kjetting og tenner under forfot og hæl. Strikken går rundt skoen, så de passer på det meste fra joggesko til støvler.",
+          ("note", "Blank stålis er den sterkeste isen, men også den glatteste. Brodder gjør det tryggere å gå, bore og måle."),
+          img="https://www.fjellsport.no/assets/blobs/snowline-pro-result-eda631ef72.jpeg", checked="2026-12-07"),
+    ],
 }
 
 
