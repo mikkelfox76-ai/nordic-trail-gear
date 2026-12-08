@@ -41,8 +41,8 @@ for _a in ARTS:
         for _l in ("no", "en"): _a[_l] = {**_a[_l], **_fix(_b[_l])}
 TODAY = datetime.date.today().isoformat()
 LAUNCH = "2026-11-18"
-AUTHOR = {"no": {"@type": "Person", "name": "Stig", "description": "Har vært offiser i mange år. Driver Nordic Trail Gear.", "url": f"{BASE}{PREFIX}/no/om/#hvem"},
-          "en": {"@type": "Person", "name": "Stig", "description": "Has served as an officer for many years. Runs Nordic Trail Gear.", "url": f"{BASE}{PREFIX}/en/about/#who"}}
+AUTHOR = {"no": {"@type": "Person", "name": "Stig", "description": "Tidligere offiser i Forsvaret med over 450 overnattingsdøgn i naturen. Går fjellturer på ski om vinteren og med overnatting om sommeren. Driver Nordic Trail Gear.", "url": f"{BASE}{PREFIX}/no/om/#hvem"},
+          "en": {"@type": "Person", "name": "Stig", "description": "Former officer in the Norwegian Armed Forces with over 450 nights outdoors. Goes on ski trips in the mountains in winter and overnight trips in summer. Runs Nordic Trail Gear.", "url": f"{BASE}{PREFIX}/en/about/#who"}}
 ORG = {"@type": "Organization", "name": "Nordic Trail Gear", "url": BASE + "/", "logo": f"{BASE}{PREFIX}/img/logo.png", "sameAs": ["https://www.facebook.com/profile.php?id=61596897741938", "https://www.instagram.com/nordictrailgear/"]}
 def ld(*objs):
     """JSON-LD script tags (structured data for search engines)."""
