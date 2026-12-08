@@ -552,7 +552,7 @@ PRODUCTS = {
           img="https://www.fjellsport.no/assets/blobs/nordic-pocket-saw-11003-original-orange-9009c2e087.png", checked="2026-12-08",
           pick={"no": "Lettest verktøy", "en": "Lightest tool"}, spec={"no": "65 cm kjede, 132 g", "en": "65 cm chain, 132 g"}),
         P("outnorth", "https://www.outnorth.com/no/turutstyr/sikkerhet-beskyttelse/skredutstyr/skredspader/black-diamond-evac-7-shovel-ultra-blue", "Black Diamond Evac 7 Shovel",
-          "Sammenleggbar spade med blad på 2,65 liter og teleskopskaft fra 66,5 til 94 cm, 794 gram. Kan også brukes i hakkemodus.",
+          "Sammenleggbar spade med blad på 2,65 liter og teleskopskaft, 66,5 cm sammenslått og 94 cm utslått, 794 gram. Kan også brukes i hakkemodus.",
           ("note", "Laget som skredspade, men passer like godt til å måke fram døra og pipa når hyttespaden står fast i en fonn."),
           img="https://www.fjellsport.no/assets/blobs/black-diamond-evac-7-shovel-ultra-blue-e6056bda89.jpeg", checked="2026-12-08",
           pick={"no": "Best til snø", "en": "Best for snow"}, spec={"no": "2,65 L blad, 794 g", "en": "2.65 L blade, 794 g"}),
