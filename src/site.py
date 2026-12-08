@@ -28,10 +28,17 @@ def first(lang):
     t = b.L[lang]
     return dict(title=t["art_h1"], lead=t["lead"], short=t["short"], secs=t["look"])
 ARTS = [dict(cat=2, slug=dict(no="hodelykt-vinter", en="winter-headlamp"), no=first("no"), en=first("en"))] + A.ARTS
+from boost import BOOST
 import os
 for _f in [FS.ART, FN.ART] + FM.ARTS:
     if not _f.get('draft') or os.environ.get('NTG_DRAFT'): ARTS.append(_f)
 
+for _a in ARTS:
+    _b = BOOST.get(_a["slug"]["no"])
+    if _b:
+        if _b.get("updated"): _a["updated"] = _b["updated"]
+        _fix = lambda v: v.replace("{P}", PREFIX) if isinstance(v, str) else ([_fix(x) for x in v] if isinstance(v, (list, tuple)) else ({k: _fix(x) for k, x in v.items()} if isinstance(v, dict) else v))
+        for _l in ("no", "en"): _a[_l] = {**_a[_l], **_fix(_b[_l])}
 TODAY = datetime.date.today().isoformat()
 LAUNCH = "2026-11-18"
 ORG = {"@type": "Organization", "name": "Nordic Trail Gear", "url": BASE + "/", "logo": f"{BASE}{PREFIX}/img/logo.png", "sameAs": ["https://www.facebook.com/profile.php?id=61596897741938", "https://www.instagram.com/nordictrailgear/"]}
@@ -42,6 +49,26 @@ def crumb_ld(lang, trail):
     items = [(b.L[lang]["home"], paths(lang)["home"])] + trail
     return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": k + 1, "name": n, "item": BASE + h} for k, (n, h) in enumerate(items)]}
 def art_img(i): return ARTS[i].get("img") or (IMGS[i] if i < len(IMGS) else "hero")
+FAQ_H = {"no": "Spørsmål og svar", "en": "Questions and answers"}
+ANS_H = {"no": "Kort svar", "en": "Short answer"}
+def answer(lang, d):
+    """Optional direct-answer box at the top of a guide: d["answer"] is HTML (a paragraph and/or a list)."""
+    return f'<section class="short answer"><h2>{ANS_H[lang]}</h2>{d["answer"]}</section>' if d.get("answer") else ""
+def table(d):
+    """Optional fact table: d["table"] = dict(h=heading, cap=caption, head=[...], rows=[[...]], note=optional)."""
+    t = d.get("table")
+    if not t: return ""
+    head = "".join(f"<th scope=\"col\">{h}</th>" for h in t["head"])
+    body = "".join("<tr>" + "".join((f"<th scope=\"row\">{c}</th>" if k == 0 else f"<td>{c}</td>") for k, c in enumerate(r)) + "</tr>" for r in t["rows"])
+    note = f'<p class="tnote">{t["note"]}</p>' if t.get("note") else ""
+    return f'<h2>{t["h"]}</h2><div class="ftable"><table><caption>{t["cap"]}</caption><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>{note}'
+def faq(lang, d):
+    """Optional FAQ: d["faq"] = [(question, answer_html), ...]. Rendered visibly and as FAQPage structured data."""
+    if not d.get("faq"): return ""
+    return f'<section class="faq"><h2>{FAQ_H[lang]}</h2>' + "".join(f"<h3>{q}</h3><p>{a}</p>" for q, a in d["faq"]) + "</section>"
+def faq_ld(d):
+    import re as _re
+    return [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": _re.sub(r"<[^>]+>", "", a)}} for q, a in d["faq"]]}] if d.get("faq") else []
 def src(name): return f"{PREFIX}/img/{name}.webp"
 def bgvideo(lang, name):
     """Silent looping background clip with a still poster and a pause button. Falls back to the still image if the clip is missing."""
@@ -104,7 +131,7 @@ def page(lang, key, title, desc, body, image="hero", cls="", data="", kind="webs
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="{PREFIX}/css/style.css?v=13">
+<link rel="stylesheet" href="{PREFIX}/css/style.css?v=14">
 </head>
 <body class="{cls}">
 <header class="top"><div class="wrap">
@@ -163,20 +190,20 @@ for lang in ("no", "en"):
         st, sd = SEO.get(a["slug"]["no"], {}).get(lang) or (f'{d["title"]} – Nordic Trail Gear', d["lead"])
         day = a.get("date", LAUNCH); dates[p[f"art{i}"]] = a.get("updated", day)
         data = ld({"@type": "Article", "headline": d["title"], "description": sd, "image": [BASE + src(art_img(i))], "datePublished": day, "dateModified": a.get("updated", day), "inLanguage": t["lang"], "author": ORG, "publisher": ORG, "mainEntityOfPage": BASE + p[f"art{i}"]},
-                  crumb_ld(lang, [(t["nav"][c], p[f"cat{c}"]), (t["nav"][4], p["guides"]), (d["title"], p[f"art{i}"])]))
+                  crumb_ld(lang, [(t["nav"][c], p[f"cat{c}"]), (t["nav"][4], p["guides"]), (d["title"], p[f"art{i}"])]), *faq_ld(d))
         short = "".join(f"<li>{s}</li>" for s in d["short"])
         secs = "".join(f"<h2>{h}</h2><p>{txt}</p>" for h, txt in d["secs"])
         if d.get("html"):
             body = f'''<article class="article story-page"><section class="banner story-hero"><video class="bg" autoplay muted loop playsinline preload="metadata" poster="{src(d.get("hero", ("snohule-hero", "snohule-storm"))[1])}" aria-hidden="true"><source src="{PREFIX}/video/{d.get("hero", ("snohule-hero", "snohule-storm"))[0]}.mp4" type="video/mp4"></video><button class="vtoggle" type="button" data-pause="{e["pause"]}" data-play="{e["play"]}">{e["pause"]}</button>
 <div class="wrap">{crumbs(lang, [(t["nav"][c], p[f"cat{c}"]), (t["nav"][4], p["guides"])])}<p class="kicker">{d["kicker"]}</p><h1>{d["title"]}</h1><p>{d["lead"]}</p><p class="date">{x["date"]}</p></div></section>
-{d["html"]().replace("{P}", PREFIX)}</article>
+{f'<div class="wrap narrow body story-answer">{answer(lang, d)}</div>' if d.get("answer") else ""}{d["html"]().replace("{P}", PREFIX)}{f'<div class="wrap narrow body story-extra">{table(d)}{faq(lang, d)}</div>' if (d.get("faq") or d.get("table")) else ""}</article>
 <section class="sec"><div class="wrap"><h2>{e["more"]}</h2>{rows(lang, rel)}</div></section>'''
             urls.append(page(lang, f"art{i}", st, sd, body, art_img(i), data=data, kind="article"))
             continue
         body = f'''<article class="article"><header><div class="wrap">{crumbs(lang, [(t["nav"][c], p[f"cat{c}"]), (t["nav"][4], p["guides"])])}
 <h1>{d["title"]}</h1><p class="date">{x["date"]}</p><p class="lede">{d["lead"]}</p></div></header>
 <div class="wrap"><img class="lead-img" src="{src(art_img(i))}" alt="" width="1344" height="756" fetchpriority="high"></div>
-<div class="wrap narrow body"><section class="short"><h2>{t["short_h"]}</h2><ul>{short}</ul></section>{PR.picks(lang, a["slug"]["no"], PREFIX)}{secs}{PR.cards(lang, a["slug"]["no"], PREFIX)}</div></article>
+<div class="wrap narrow body"><section class="short"><h2>{t["short_h"]}</h2><ul>{short}</ul></section>{PR.picks(lang, a["slug"]["no"], PREFIX)}{answer(lang, d)}{secs}{table(d)}{faq(lang, d)}{PR.cards(lang, a["slug"]["no"], PREFIX)}</div></article>
 <section class="sec"><div class="wrap"><h2>{e["more"]}</h2>{rows(lang, rel)}</div></section>'''
         urls.append(page(lang, f"art{i}", st, sd, body, art_img(i), data=data, kind="article"))
     groups = [(t["cats"][c][0], [a["slug"]["no"] for a in ARTS if a["cat"] == c]) for c in range(4)]

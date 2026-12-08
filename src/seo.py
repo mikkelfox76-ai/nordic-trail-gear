@@ -42,7 +42,7 @@ SEO = {
   no=("Fjellvettreglene forklart: de ni reglene | Nordic Trail Gear", "Fjellvettreglene forklart, regel for regel, med film: hva de ni reglene betyr i praksis, og historien om påsken 1967 som de ble til etter."),
   en=("The Norwegian mountain code explained | Nordic Trail Gear", "The Norwegian mountain code explained rule by rule, with film: what the nine rules mean in practice, and the Easter of 1967 that led to them.")),
 "pakkeliste-vintertur": dict(
-  no=("Pakkeliste for vintertur: alt i sekken | Nordic Trail Gear", "Pakkeliste for vintertur med film: klær, sikkerhetsutstyr, kart og kompass, mat og drikke. Dette skal alltid være med i sekken på fjellet."),
+  no=("Pakkeliste vintertur (DNT): alt i sekken | Nordic Trail Gear", "Pakkeliste for vintertur med film: klær, sikkerhetsutstyr, kart og kompass, mat og drikke. Dette skal alltid være med i sekken på fjellet."),
   en=("Winter hiking packing list: the gear | Nordic Trail Gear", "Winter hiking packing list with film: clothing, safety gear, map and compass, food and drink. What should always be in your pack in the mountains.")),
 "julegaver-til-turfolk": dict(
   no=("Julegaver til turfolk: 8 ideer | Nordic Trail Gear", "Julegaver til turfolk fra under 300 til over 1500 kroner: ullsokker, hodelykt, termos, kokesett, powerbank og ullgenser. Dette bør du vite før du kjøper."),

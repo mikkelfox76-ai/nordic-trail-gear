@@ -253,3 +253,21 @@ main>:last-child:not(.band){padding-bottom:110px}
 .shopinfo h2{margin:0 0 8px;font-size:1.15rem}
 .shopinfo p{margin:8px 0 0}
 .shopgrp{margin-top:40px}
+
+/* direct answer, fact table and FAQ on guides */
+.answer{margin:28px 0}
+.answer p{margin:0;font-size:19px}
+.answer ol,.answer ul{margin:10px 0 0;padding-left:24px;display:grid;gap:6px;font-size:18px}
+.story-answer{padding-top:8px}
+.story-extra{padding-bottom:40px}
+.ftable{overflow-x:auto;margin-top:14px;background:#fff;border-radius:18px;box-shadow:var(--soft)}
+.ftable table{width:100%;border-collapse:collapse;font-size:.95rem}
+.ftable caption{text-align:left;padding:14px 14px 0;color:var(--muted);font-size:.85rem}
+.ftable th,.ftable td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.ftable thead th{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.ftable tbody th{font-weight:600;white-space:nowrap}
+.ftable tr:last-child th,.ftable tr:last-child td{border-bottom:0}
+.tnote{font-size:.85rem;color:var(--muted);margin-top:10px}
+.faq h3{font-size:1.1rem;margin:22px 0 6px}
+.faq p{margin:0}
+@media (max-width:640px){.ftable thead{display:none}.ftable tr{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;padding:11px 14px;border-bottom:1px solid var(--line)}.ftable tr:last-child{border-bottom:0}.ftable th,.ftable td{padding:0;border:0}.ftable td:last-child{grid-column:1/-1;color:var(--muted)}}
