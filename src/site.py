@@ -34,7 +34,7 @@ for _f in [FS.ART, FN.ART] + FM.ARTS:
 
 TODAY = datetime.date.today().isoformat()
 LAUNCH = "2026-11-18"
-ORG = {"@type": "Organization", "name": "Nordic Trail Gear", "url": BASE + "/", "logo": f"{BASE}{PREFIX}/img/logo.png", "sameAs": ["https://www.facebook.com/profile.php?id=61596897741938"]}
+ORG = {"@type": "Organization", "name": "Nordic Trail Gear", "url": BASE + "/", "logo": f"{BASE}{PREFIX}/img/logo.png", "sameAs": ["https://www.facebook.com/profile.php?id=61596897741938", "https://www.instagram.com/nordictrailgear/"]}
 def ld(*objs):
     """JSON-LD script tags (structured data for search engines)."""
     return "".join('<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", **o}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n" for o in objs)
@@ -118,7 +118,7 @@ def page(lang, key, title, desc, body, image="hero", cls="", data="", kind="webs
 <footer class="foot"><div class="wrap">
 <div><a class="brand" href="{p["home"]}">{MARK}Nordic Trail Gear</a><p>{t["disc"]}</p></div>
 <div><h2>{t["cats_h"]}</h2><ul>{catl}</ul></div>
-<div><h2>{e["site"]}</h2><ul><li><a href="{p["guides"]}">{x["all_h"]}</a></li><li><a href="{p["shop"]}">{x["shop_n"]}</a></li>{info}<li><a href="https://www.facebook.com/profile.php?id=61596897741938" rel="me noopener">Facebook</a></li></ul></div>
+<div><h2>{e["site"]}</h2><ul><li><a href="{p["guides"]}">{x["all_h"]}</a></li><li><a href="{p["shop"]}">{x["shop_n"]}</a></li>{info}<li><a href="https://www.facebook.com/profile.php?id=61596897741938" rel="me noopener">Facebook</a></li><li><a href="https://www.instagram.com/nordictrailgear/" rel="me noopener">Instagram</a></li></ul></div>
 </div></footer>
 {JS}
 </body>
@@ -204,5 +204,7 @@ open(OUT + "/.nojekyll", "w").write("")
 os.makedirs(OUT + "/no", exist_ok=True)
 open(OUT + "/no/index.html", "w").write(f'<!doctype html><html lang="nb"><head><meta charset="utf-8"><title>Nordic Trail Gear</title><link rel="canonical" href="{BASE}{PREFIX}/"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={PREFIX}/"></head><body><a href="{PREFIX}/">Nordic Trail Gear</a></body></html>')
 open(OUT + "/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{dates.get(u, TODAY)}</lastmod></url>" for u in urls) + "</urlset>")
+INDEXNOW_KEY = "68f9d9f9b7745e1a48e452c614d267d2"  # IndexNow (Bing/ChatGPT): key file in the site root, see src/indexnow.py
+open(OUT + f"/{INDEXNOW_KEY}.txt", "w").write(INDEXNOW_KEY)
 open(OUT + "/robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}{PREFIX}/sitemap.xml\n")
 print(len(urls), "pages")

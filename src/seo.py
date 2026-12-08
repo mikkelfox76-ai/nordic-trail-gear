@@ -33,8 +33,8 @@ SEO = {
   no=("Kikkert tall forklart: hva betyr 8x42? | Nordic Trail Gear", "8x42, 10x50 eller 10x25? Første tall er forstørrelsen, andre er objektivet i mm. Slik velger du riktig kikkert til tur og jakt på 2 minutter."),
   en=("Binocular numbers explained: 8x42 vs 10x50 | Nordic Trail Gear", "What do the numbers on binoculars mean? 8x42 vs 10x50: magnification, objective size and brightness, field of view and sealing explained.")),
 "snohule-i-snostorm": dict(
-  no=("Grave snøhule: steg for steg i uvær | Nordic Trail Gear", "Slik graver du en snøhule når uværet kommer. Steg for steg med film og tegninger: hvor du graver, hvordan hula bygges, og hvordan du holder varmen."),
-  en=("How to dig a snow cave, step by step | Nordic Trail Gear", "How to dig a snow cave when the storm hits. Step by step with film and drawings: where to dig, how to build the cave and how to stay warm.")),
+  no=("Grave snøhule trygt: steg for steg | Nordic Trail Gear", "Slik graver du en trygg snøhule: hvor du graver, sjekk av snødybden, kuldegrop og ventilasjon, og hvordan du holder varmen til uværet gir seg."),
+  en=("How to dig a snow cave safely | Nordic Trail Gear", "How to dig a snow cave shelter safely: where to dig, checking the snow depth, the cold trap, the air hole, and how to stay warm until the storm passes.")),
 "uforutsett-natt-ute": dict(
   no=("Uforutsett natt ute: slik holder du varmen | Nordic Trail Gear", "Når dagsturen blir til en uforutsett natt ute: slik klarer du deg med det du har i sekken, og dette holder deg varm til det lysner."),
   en=("Unplanned night outdoors: how to stay warm | Nordic Trail Gear", "When a day hike turns into an unplanned night outdoors: how to get through it with what is in your pack, and what keeps you warm until dawn.")),
