@@ -41,6 +41,8 @@ for _a in ARTS:
         for _l in ("no", "en"): _a[_l] = {**_a[_l], **_fix(_b[_l])}
 TODAY = datetime.date.today().isoformat()
 LAUNCH = "2026-11-18"
+AUTHOR = {"no": {"@type": "Person", "name": "Stig", "description": "Har vært offiser i mange år. Driver Nordic Trail Gear.", "url": f"{BASE}{PREFIX}/no/om/#hvem"},
+          "en": {"@type": "Person", "name": "Stig", "description": "Has served as an officer for many years. Runs Nordic Trail Gear.", "url": f"{BASE}{PREFIX}/en/about/#who"}}
 ORG = {"@type": "Organization", "name": "Nordic Trail Gear", "url": BASE + "/", "logo": f"{BASE}{PREFIX}/img/logo.png", "sameAs": ["https://www.facebook.com/profile.php?id=61596897741938", "https://www.instagram.com/nordictrailgear/"]}
 def ld(*objs):
     """JSON-LD script tags (structured data for search engines)."""
@@ -189,7 +191,7 @@ for lang in ("no", "en"):
         rel = ([k for k in newest if k != i and ARTS[k]["cat"] == c] + [k for k in newest if k != i and ARTS[k]["cat"] != c])[:4]
         st, sd = SEO.get(a["slug"]["no"], {}).get(lang) or (f'{d["title"]} – Nordic Trail Gear', d["lead"])
         day = a.get("date", LAUNCH); dates[p[f"art{i}"]] = a.get("updated", day)
-        data = ld({"@type": "Article", "headline": d["title"], "description": sd, "image": [BASE + src(art_img(i))], "datePublished": day, "dateModified": a.get("updated", day), "inLanguage": t["lang"], "author": ORG, "publisher": ORG, "mainEntityOfPage": BASE + p[f"art{i}"]},
+        data = ld({"@type": "Article", "headline": d["title"], "description": sd, "image": [BASE + src(art_img(i))], "datePublished": day, "dateModified": a.get("updated", day), "inLanguage": t["lang"], "author": AUTHOR[lang], "publisher": ORG, "mainEntityOfPage": BASE + p[f"art{i}"]},
                   crumb_ld(lang, [(t["nav"][c], p[f"cat{c}"]), (t["nav"][4], p["guides"]), (d["title"], p[f"art{i}"])]), *faq_ld(d))
         short = "".join(f"<li>{s}</li>" for s in d["short"])
         secs = "".join(f"<h2>{h}</h2><p>{txt}</p>" for h, txt in d["secs"])
