@@ -71,4 +71,7 @@ SEO = {
 "hvor-tykk-ma-isen-vaere": dict(
   no=("Hvor tykk må isen være? Tall og istyper | Nordic Trail Gear", "Hvor tykk må isen være? Minst 10 cm stålis for én person, mer for grupper og snøscooter. Slik skiller du stålis, sørpeis og våris, og slik måler du isen."),
   en=("How thick must ice be to walk on? | Nordic Trail Gear", "How thick must ice be? At least 10 cm of black ice for one person, more for groups and snowmobiles. Black, slush and spring ice, and how to measure it.")),
+"kjekt-a-ha-pa-hytta-vinter": dict(
+  no=('Kjekt å ha på hytta i vinter: 6 valg | Nordic Trail Gear', 'Kjekt å ha på hytta i vinter: vi sammenligner lanterne, kløyvøks, lommesag, snøspade og hyttetøfler, og forklarer brannvern og tørr ved.'),
+  en=('Winter cabin essentials: 6 picks | Nordic Trail Gear', 'Winter cabin essentials: we compare a lantern, splitting axe, pocket saw, snow shovel and cabin booties, and explain fire safety and dry firewood.')),
 }
