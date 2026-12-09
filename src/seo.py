@@ -74,4 +74,7 @@ SEO = {
 "kjekt-a-ha-pa-hytta-vinter": dict(
   no=('Kjekt å ha på hytta i vinter: 6 valg | Nordic Trail Gear', 'Kjekt å ha på hytta i vinter: vi sammenligner lanterne, kløyvøks, lommesag, snøspade og hyttetøfler, og forklarer brannvern og tørr ved.'),
   en=('Winter cabin essentials: 6 picks | Nordic Trail Gear', 'Winter cabin essentials: we compare a lantern, splitting axe, pocket saw, snow shovel and cabin booties, and explain fire safety and dry firewood.')),
+"votter-eller-hansker": dict(
+  no=("Votter eller hansker: hva er varmest? | Nordic Trail Gear", "Votter eller hansker? Votter er varmest, hansker gir grep. Slik kler du hendene i lag, velger etter tur, finner riktig passform og holder fingrene varme."),
+  en=("Mittens or gloves: which is warmer? | Nordic Trail Gear", "Mittens or gloves? Mittens are warmer, gloves give grip. How to layer your hands, choose by activity, get the fit right and keep your fingers warm.")),
 }
