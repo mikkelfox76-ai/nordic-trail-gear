@@ -531,10 +531,10 @@ PRODUCTS = {
           pick={"no": "Best som sett", "en": "Best set"}, spec={"no": "Trøye + longs, 42 % ull", "en": "Top + bottoms, 42% wool"}),
     ],
     "votter-eller-hansker": [
-        P("outnorth", "https://www.outnorth.com/no/herre/herreklaer/hansker-votter-og-vanter-herre/skihansker-herre/hestra-army-leather-heli-ski-mitt-svart", "Hestra Army Leather Heli Ski Mitt",
+        P("outnorth", "https://www.outnorth.com/no/herre/herreklaer/hansker-votter-og-vanter-herre/skihansker-herre/hestra-army-leather-heli-ski-mitt-rod-12", "Hestra Army Leather Heli Ski Mitt",
           "Varm vott med lang mansjett, avtakbar innervott og håndflate i geiteskinn for godt grep. Oversiden er i et pustende trelags materiale, og vottene strammes med borrelås.",
           ("note", "Innervotten kan tas ut og tørker raskere for seg. Får 4,8 av 5 i 113 kundeomtaler hos Outnorth."),
-          img="https://www.fjellsport.no/assets/blobs/hestra-army-leather-heli-ski-mitt-black-77b7c3e8d3.png", checked="2026-12-09"),
+          img="https://www.fjellsport.no/assets/blobs/hestra-army-leather-heli-ski-mitt-red-a7eea8be84.png", checked="2026-12-09"),
         P("outnorth", "https://www.outnorth.com/no/herre/herreklaer/hansker-votter-og-vanter-herre/skihansker-herre/hestra-army-leather-heli-ski-5-finger-svart", "Hestra Army Leather Heli Ski 5-finger",
           "Femfingerversjonen av samme klassiker: lang mansjett, vindtett og vannavvisende overside, syntetisk fôr som kan tas ut, og geiteskinn i håndflaten.",
           ("note", "Velg hansken når du trenger fingrene til bindinger og glidelåser, og votten når du står mye stille. 4,7 av 5 i 120 kundeomtaler hos Outnorth."),
