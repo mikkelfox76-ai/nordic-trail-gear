@@ -77,4 +77,7 @@ SEO = {
 "votter-eller-hansker": dict(
   no=("Votter eller hansker: hva er varmest? | Nordic Trail Gear", "Votter eller hansker? Votter er varmest, hansker gir grep. Slik kler du hendene i lag, velger etter tur, finner riktig passform og holder fingrene varme."),
   en=("Mittens or gloves: which is warmer? | Nordic Trail Gear", "Mittens or gloves? Mittens are warmer, gloves give grip. How to layer your hands, choose by activity, get the fit right and keep your fingers warm.")),
+"beste-dunjakke-tur": dict(
+  no=("Beste dunjakke til tur: 6 valg | Nordic Trail Gear", "Beste dunjakke til tur: vi sammenligner seks dunjakker til herre og dame, fra lette pausejakker på 338 g til varme jakker for kulde og fuktig vær."),
+  en=("Best down jackets for hiking: 6 picks | Nordic Trail Gear", "Best down jackets for hiking: we compare six men's and women's down jackets, from light 338 g break jackets to warm ones for hard cold and damp weather.")),
 }
