@@ -626,6 +626,20 @@ PRODUCTS = {
           ("note", "Blank stålis er den sterkeste isen, men også den glatteste. Brodder gjør det tryggere å gå, bore og måle."),
           img="https://www.fjellsport.no/assets/blobs/snowline-pro-result-eda631ef72.jpeg", checked="2026-12-07"),
     ],
+    "brenner-i-kulda": [
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/lage-mat-spise/stormkjokken/multifuelbrenner/primus-omnifuel-ii-with-fuel-bottle", "Primus OmniFuel II med brenselflaske",
+          "Multifuelbrenner som går på gass, bensin, parafin og diesel, med 3000 W effekt. Leveres med brenselflaske, pumpe, vindskjerm, varmereflektor og multiverktøy med rensenål. Flammen reguleres med et eget håndtak som kan brukes med hansker.",
+          ("note", "Bygget for fire sesonger og en trygg vinterbrenner fordi pumpen gir trykk uansett temperatur. Får 4,5 av 5 i 118 kundeomtaler hos Outnorth."),
+          img="https://www.fjellsport.no/assets/blobs/primus-omnifuel-ii-with-bottle-pouch-nocolour-537c53c3b4.png", checked="2026-12-11"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/lage-mat-spise/stormkjokken/gassbrenner/primus-omnilite-titan", "Primus OmniLite Ti med brenselflaske",
+          "Mindre og lettere søster av OmniFuel, med vindskjerm og kjelestøtte i titan. Brenneren veier 239 g, eller 341 g med pumpe, og leveres med 0,35-liters brenselflaske og oppbevaringspose.",
+          ("note", "Bruker mindre drivstoff enn OmniFuel og passer når vekta teller. Får 4,7 av 5 i 15 kundeomtaler hos Outnorth."),
+          img="https://www.fjellsport.no/assets/blobs/primus-omnilite-ti-bottle-pouch-onecolour-7ac3bd97fa.jpeg", checked="2026-12-11"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/lage-mat-spise/stormkjokken/gassbrenner/primus-express-spider-ii", "Primus Express Spider II",
+          "Gassbrenner med slange, slik at brenneren står lavt og stødig og gassboksen står for seg selv. Veier 200 g, gir 2000 W og leveres med varmereflektor og pose.",
+          ("note", "Outnorth oppgir den til tre sesonger. Får 4,8 av 5 i 44 kundeomtaler hos Outnorth."),
+          img="https://www.fjellsport.no/assets/blobs/328485-express-spider-1-productimages-a0c7ccb9b3.png", checked="2026-12-11"),
+    ],
 }
 
 

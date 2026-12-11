@@ -80,4 +80,7 @@ SEO = {
 "beste-dunjakke-tur": dict(
   no=("Beste dunjakke til tur: 6 valg | Nordic Trail Gear", "Beste dunjakke til tur: vi sammenligner seks dunjakker til herre og dame, fra lette pausejakker på 338 g til varme jakker for kulde og fuktig vær."),
   en=("Best down jackets for hiking: 6 picks | Nordic Trail Gear", "Best down jackets for hiking: we compare six men's and women's down jackets, from light 338 g break jackets to warm ones for hard cold and damp weather.")),
+"brenner-i-kulda": dict(
+  no=("Brenner i kulda: gass eller bensin? | Nordic Trail Gear", "Hvorfor gassbrenneren svikter i kulda, hva vintergass og flytende gass gjør, når bensin er best, og hvordan du lager mat trygt uten kullos i telt og snøhule."),
+  en=("Camping stove in the cold: gas or fuel? | Nordic Trail Gear", "Why gas stoves struggle in the cold, what winter gas and liquid feed do, when a liquid-fuel stove is best, and how to cook safely without carbon monoxide.")),
 }
