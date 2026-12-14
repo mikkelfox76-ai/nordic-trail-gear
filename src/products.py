@@ -283,7 +283,7 @@ PRODUCTS = {
           img=F + "salomon-toundra-pro-cswp-women-s-phantom-68a900b880.jpeg", checked="2026-12-14",
           pick={"no": "Varm og lett", "en": "Warm and light"}, spec={"no": "Aerogel, oppgitt til -40 °C", "en": "Aerogel, rated to -40 °C"}),
         P("outnorth", "https://www.outnorth.com/no/dame/damesko/hverdagssko-dame/hverdagstursko-dame/forede-tursko-dame/women-s-reki-gore-tex-felt-boot-114285-FS391497", "Pomar Reki Gore-Tex Felt Boot (dame)",
-          "Høy finsk filtstøvel til dame med ullfôr, Gore-Tex-membran og glidelås. Pomar oppgir at den tåler ned mot -35 °C.",
+          "Høy finsk filtstøvel til dame i ullfilt med vanntett, isolerende Gore-Tex-fôr og glidelås. Pomar oppgir at den tåler ned mot -35 °C.",
           ("note", "Uttakbar innersåle, så den tørker lettere over natta. Får 4,6 av 5 i 112 kundeomtaler hos Outnorth."),
           img=F + "pomar-women-s-reki-gore-tex-felt-boot-granit-felt-black-waxy-leather-fc62d38896.jpeg", checked="2026-12-14",
           pick={"no": "Best til stillesitting", "en": "Best for sitting still"}, spec={"no": "Ullfilt, oppgitt til -35 °C", "en": "Wool felt, rated to -35 °C"}),
