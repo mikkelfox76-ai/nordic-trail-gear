@@ -83,4 +83,7 @@ SEO = {
 "brenner-i-kulda": dict(
   no=("Brenner i kulda: gass eller bensin? | Nordic Trail Gear", "Hvorfor gassbrenneren svikter i kulda, hva vintergass og flytende gass gjør, når bensin er best, og hvordan du lager mat trygt uten kullos i telt og snøhule."),
   en=("Camping stove in the cold: gas or fuel? | Nordic Trail Gear", "Why gas stoves struggle in the cold, what winter gas and liquid feed do, when a liquid-fuel stove is best, and how to cook safely without carbon monoxide.")),
+"beste-vintersko-dame": dict(
+  no=("Beste vintersko til dame: 6 valg | Nordic Trail Gear", "Beste vintersko til dame: vi sammenligner seks vintersko og -støvler, fra en lett sko på 310 g til filtstøvel for -35 °C og piggsko for is."),
+  en=("Best winter shoes for women: 6 picks | Nordic Trail Gear", "Best winter shoes for women: we compare six winter shoes and boots, from a light 310 g shoe to a felt boot rated to -35 °C and studded shoes for ice.")),
 }
