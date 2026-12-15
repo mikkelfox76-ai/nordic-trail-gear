@@ -710,6 +710,19 @@ PRODUCTS = {
           ("note", "Outnorth oppgir den til tre sesonger. Får 4,8 av 5 i 44 kundeomtaler hos Outnorth."),
           img="https://www.fjellsport.no/assets/blobs/328485-express-spider-1-productimages-a0c7ccb9b3.png", checked="2026-12-14"),
     ],
+    "pakkeliste-skiferie": [
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/sikkerhet-beskyttelse/hjelmer/skihjelmer/salomon-junior-s-orka-visor-white-FS728613", "Salomon Orka Visor (junior)",
+          "Alpinhjelm til barn med integrert, utskiftbart visir i kategori 2, så barnet slipper egne skibriller. Størrelse 49–53 cm, 435 g, justeres med hjul bak og har uttakbart, vaskbart fôr. Godkjent etter EN 1077.",
+          ("note", "Visiret beskytter også tennene. Hjelmen har ikke rotasjonsbeskyttelse."),
+          img="https://www.fjellsport.no/assets/blobs/l45433300-0-vir-orka-visor-white-b4094daf2a.png", checked="2026-12-15"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/sikkerhet-beskyttelse/hjelmer/skihjelmer/giro-spur-jr-mips-mat-black-FS724642", "Giro Spur Mips (junior)",
+          "Lett alpinhjelm til barn med Mips, et lag som skal redusere rotasjonskreftene mot hodet ved et fall. Veier 360 g, har ventilasjon og justering som kan brukes med hansker, og passer med Giro-skibriller. Godkjent etter EN 1077.",
+          img="https://www.fjellsport.no/assets/blobs/41159-255-2-68c00563e1.png", checked="2026-12-15"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/briller-kikkerter/skibriller/salomon-lumi-access-black-449589", "Salomon Lumi Access (barn)",
+          "Skibriller til barn 6–11 år med speilglass i kategori 2 for vanlige lysforhold, 100 % UV-filter, antiduggbehandling og utskiftbart glass. Veier 110 g og kan brukes over vanlige briller.",
+          ("note", "Har 25 kundeomtaler hos Outnorth."),
+          img="https://www.fjellsport.no/assets/blobs/png-2000px-max-72dpi-kopiera-00746e7ff8.jpeg", price="395 kr", checked="2026-12-15"),
+    ],
 }
 
 

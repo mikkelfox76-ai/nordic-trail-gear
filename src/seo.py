@@ -86,4 +86,7 @@ SEO = {
 "beste-vintersko-dame": dict(
   no=("Beste vintersko til dame: 6 valg | Nordic Trail Gear", "Beste vintersko til dame: vi sammenligner seks vintersko og -støvler, fra en lett sko på 310 g til filtstøvel for -35 °C og piggsko for is."),
   en=("Best winter shoes for women: 6 picks | Nordic Trail Gear", "Best winter shoes for women: we compare six winter shoes and boots, from a light 310 g shoe to a felt boot rated to -35 °C and studded shoes for ice.")),
+"pakkeliste-skiferie": dict(
+  no=("Pakkeliste skiferie med barn og alpint | Nordic Trail Gear", "Pakkeliste til skiferie i bakken og på hytta: klær til heis og barnebakke, hjelm, skibriller og sol, helsetrygdkort og forsikring. Dette bør med."),
+  en=("Ski holiday packing list for families | Nordic Trail Gear", "Ski holiday packing list for the slopes and the cabin: clothes for lifts and ski school, helmet, goggles and sun, health card and insurance.")),
 }
