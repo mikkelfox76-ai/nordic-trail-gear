@@ -89,4 +89,7 @@ SEO = {
 "pakkeliste-skiferie": dict(
   no=("Pakkeliste skiferie med barn og alpint | Nordic Trail Gear", "Pakkeliste til skiferie i bakken og på hytta: klær til heis og barnebakke, hjelm, skibriller og sol, helsetrygdkort og forsikring. Dette bør med."),
   en=("Ski holiday packing list for families | Nordic Trail Gear", "Ski holiday packing list for the slopes and the cabin: clothes for lifts and ski school, helmet, goggles and sun, health card and insurance.")),
+"beste-turdingser": dict(
+  no=("Beste turdingser til vinteren: 6 valg | Nordic Trail Gear", "Beste turdingser til vinterturen: vi sammenligner hodelykter på 1 500 lumen, powerbanker på 10 000 og 20 000 mAh, solcellepanel og en GPS-klokke på 60 g."),
+  en=("Best hiking gadgets for winter: 6 picks | Nordic Trail Gear", "Best hiking gadgets for winter: we compare 1,500-lumen headlamps, 10,000 and 20,000 mAh power banks, a solar panel and a 60 g GPS watch.")),
 }
