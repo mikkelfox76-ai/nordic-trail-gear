@@ -92,4 +92,7 @@ SEO = {
 "beste-turdingser": dict(
   no=("Beste turdingser til vinteren: 6 valg | Nordic Trail Gear", "Beste turdingser til vinterturen: vi sammenligner hodelykter på 1 500 lumen, powerbanker på 10 000 og 20 000 mAh, solcellepanel og en GPS-klokke på 60 g."),
   en=("Best hiking gadgets for winter: 6 picks | Nordic Trail Gear", "Best hiking gadgets for winter: we compare 1,500-lumen headlamps, 10,000 and 20,000 mAh power banks, a solar panel and a 60 g GPS watch.")),
+"pakkeliste-topptur-ski": dict(
+  no=("Pakkeliste topptur ski: alt i sekken | Nordic Trail Gear", "Pakkeliste for topptur på ski: ski, feller og støvler, skredsøker, spade og søkestang, klær i lag, førstehjelp og nødutstyr. Sjekk Varsom før du drar."),
+  en=("Ski touring packing list: what to bring | Nordic Trail Gear", "Ski touring packing list: skis, skins and boots, transceiver, shovel and probe, layered clothing, first aid and emergency gear. Check the forecast first.")),
 }
