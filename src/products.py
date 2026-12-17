@@ -754,6 +754,18 @@ PRODUCTS = {
           img="https://www.fjellsport.no/assets/blobs/suunto-race-s-all-black-ss051013000-perspective-quarter-c36-new-year-fireworks-defc3a7c86.jpeg", price="2 690 kr", checked="2026-12-16",
           pick={"no": "Beste GPS-klokke", "en": "Best GPS watch"}, spec={"no": "30 t GPS, 60 g", "en": "30 h GPS, 60 g"}),
     ],
+    "pakkeliste-topptur-ski": [
+        P("outnorth", "https://www.outnorth.com/no/varemerker/pieps/pieps-set-powder-bt-329-3137", "PIEPS Set Powder BT",
+          "Komplett skredsett med skredsøker, søkestang og spade. Søkeren har tre antenner og 60 meters søkebredde, søkestanga er 260 cm, og spaden er 94 cm lang. Hele settet veier 1155 g (søker 220 g, søkestang 295 g, spade 640 g).",
+          ("note", "Leveres med bæresele og tre AAA-batterier. Har 10 kundeomtaler hos Outnorth."),
+          img="https://www.fjellsport.no/assets/blobs/pieps-pieps-set-powder-bt-translucent-blue-7d931b8a1e.png", price="2 995 kr", checked="2026-12-17"),
+        P("outnorth", "https://www.outnorth.com/no/varemerker/bca/bca-dozer-1t-shovel-blue-bla", "BCA Dozer 1T",
+          "Skredspade med blad i varmebehandlet aluminium og skaft som kan trekkes ut fra 59 til 76 cm. Veier 545 g.",
+          img="https://www.fjellsport.no/assets/blobs/bca-dozer-1t-avalanche-shovel-blue-042411e403.jpeg", checked="2026-12-17"),
+        P("outnorth", "https://www.outnorth.com/no/turutstyr/sikkerhet-beskyttelse/skredutstyr/sokestang/pieps-aluminium-probe-260-329-3135", "PIEPS Alu 260 Sport",
+          "Søkestang i seks deler, 260 cm lang og 12,5 mm tykk. Veier 295 g og foldes sammen til sekken.",
+          img="https://www.fjellsport.no/assets/blobs/pieps-pieps-alu-260-sport-black-a16ab427e4.png", checked="2026-12-17"),
+    ],
 }
 
 
