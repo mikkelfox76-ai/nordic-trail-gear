@@ -76,7 +76,7 @@ ARTS = [
          ("Boots", "A high cuff and a stiffer sole give support on scree, bog and steep ground. You notice it most when the pack is heavy."),
          ("With or without a membrane", "A waterproof membrane keeps feet dry in wet grass and bog. Shoes without one are airier and dry faster once they have got wet."),
          ("Fit", "Feet swell a little through the day. Check that your toes do not hit the front going downhill, and that the heel stays put.")])),
- dict(cat=0, slug=dict(no="velge-telt", en="choosing-a-tent"),
+ dict(cat=0, img="telt-nordlys", slug=dict(no="velge-telt", en="choosing-a-tent"),
   no=dict(title="Slik velger du telt til nordiske forhold",
    lead="Vind, regn og lyse netter stiller egne krav til teltet. Dette bør du avklare før du velger.",
    short=["Velg sesong etter den verste turen du planlegger.", "Tunneltelt gir mest plass for vekta, kuppeltelt står støtt på alle underlag.", "Et telt som settes opp med ytterduken først, holder innerteltet tørt i regn."],
