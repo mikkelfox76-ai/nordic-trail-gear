@@ -96,6 +96,6 @@ SEO = {
   no=("Pakkeliste topptur ski: alt i sekken | Nordic Trail Gear", "Pakkeliste for topptur på ski: ski, feller og støvler, skredsøker, spade og søkestang, klær i lag, førstehjelp og nødutstyr. Sjekk Varsom før du drar."),
   en=("Ski touring packing list: what to bring | Nordic Trail Gear", "Ski touring packing list: skis, skins and boots, transceiver, shovel and probe, layered clothing, first aid and emergency gear. Check the forecast first.")),
 "beste-votter-vinter": dict(
-  no=("Beste votter til vinteren: 5 valg | Nordic Trail Gear", "Beste votter til vinteren: vi sammenligner fem votter, fra en ullvott uten fôr til skinnvotter med 170 g isolasjon for -31 °C, til ski, kulde og hverdag."),
-  en=("Best winter mittens: 5 picks | Nordic Trail Gear", "Best winter mittens: we compare five mittens, from an unlined wool mitten to leather mitts with 170 g of insulation rated to -31 °C, for skiing and cold days.")),
+  no=("Beste votter til vinteren: 5 valg | Nordic Trail Gear", "Beste votter til vinteren: vi sammenligner fem votter, fra en ullvott uten fôr til skinnvotter med 170 g isolasjon for -26 °C, til ski, kulde og hverdag."),
+  en=("Best winter mittens: 5 picks | Nordic Trail Gear", "Best winter mittens: we compare five mittens, from an unlined wool mitten to leather mitts with 170 g of insulation rated to -26 °C, for skiing and cold days.")),
 }
