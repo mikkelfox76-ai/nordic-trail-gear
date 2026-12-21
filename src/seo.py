@@ -98,4 +98,7 @@ SEO = {
 "beste-votter-vinter": dict(
   no=("Beste votter til vinteren: 5 valg | Nordic Trail Gear", "Beste votter til vinteren: vi sammenligner fem votter, fra en ullvott uten fôr til skinnvotter med 170 g isolasjon for -26 °C, til ski, kulde og hverdag."),
   en=("Best winter mittens: 5 picks | Nordic Trail Gear", "Best winter mittens: we compare five mittens, from an unlined wool mitten to leather mitts with 170 g of insulation rated to -26 °C, for skiing and cold days.")),
+"klaer-fjelltur-vinter": dict(
+  no=("Fjelltur klær vinter: fra topp til tå | Nordic Trail Gear", "Fjelltur om vinteren: hva du har på deg, fra ullundertøy og mellomlag til vindtett anorakk, lue, votter og sokker. Og hvorfor bomull gjør deg kald."),
+  en=("What to wear winter hiking: head to toe | Nordic Trail Gear", "What to wear on a winter mountain hike: wool base layers, mid layers, a windproof anorak, hat, mittens and socks. And why cotton makes you cold.")),
 }

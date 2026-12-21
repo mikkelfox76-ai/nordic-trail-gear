@@ -813,6 +813,18 @@ PRODUCTS = {
           img="https://www.fjellsport.no/assets/blobs/varg-unisex-vargon-wool-mittens-off-white-cd5fadf19f.jpeg", checked="2026-12-18",
           pick={"no": "Best i ull", "en": "Best in wool"}, spec={"no": "60 % resirkulert ull", "en": "60% recycled wool"}),
     ],
+    "klaer-fjelltur-vinter": [
+        P("outnorth", "https://www.outnorth.com/no/varemerker/swix/swix-fjell-anorak-m-dune-617530", "Swix Fjell Anorak (herre)",
+          "Fjellanorakk i tre lag polyester, vind- og vanntett med 20 000 mm vannsøyle og pusteevne på 20 000 g/m²/24 t. Tapede sømmer, fast hette, ventilasjonsglidelåser under armene, sideglidelås og stor brystlomme.",
+          img="https://www.fjellsport.no/assets/blobs/25113-25-94600-main-h26-1-cf1b886f68.jpeg", checked="2026-12-21"),
+        P("outnorth", "https://www.outnorth.com/no/varemerker/woolpower/woolpower-balaclava-200-black-357-1709", "Woolpower Balaclava 200",
+          "Balaklava i 60 % merinoull med polyester og polyamid, laget i Sverige. Dekker hode, hals og nakke, med åpning for øyne og nese.",
+          img="https://www.fjellsport.no/assets/blobs/balaclava-200-black-isolated-e60eff0167.jpeg", price="499 kr", checked="2026-12-21"),
+        P("outnorth", "https://www.outnorth.com/no/varemerker/urberg/urberg-outdoot-gaiters-black", "Urberg Outdoor Gaiters",
+          "Gamasjer i ripstop-polyester og -nylon, vannavvisende til 1500 mm, med stropp under foten. 33–38,5 cm høye avhengig av størrelse.",
+          ("note", "Har 517 kundeomtaler hos Outnorth."),
+          img="https://www.fjellsport.no/assets/blobs/urberg-outdoor-gaiters-black-d763f52bc6.jpeg", checked="2026-12-21"),
+    ],
 }
 
 
