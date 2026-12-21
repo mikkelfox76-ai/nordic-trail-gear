@@ -91,7 +91,7 @@ ARTS = [
          ("Tunnel or dome", "Tunnel tents give a lot of space for the weight but must be pitched end-on to the wind and need good pegs. Dome tents are freestanding and easier on rock and hard ground."),
          ("Size and weight", "A two-person tent is tight for two with gear. Many people size up by one. A vestibule gives room for packs and wet boots."),
          ("Pitching in rain", "Tents where fly and inner go up together, or fly first, keep the sleeping area dry when you make camp in bad weather.")])),
- dict(cat=0, slug=dict(no="sovepose-temperatur", en="sleeping-bag-ratings"),
+ dict(cat=0, img="sovepose-vinter", slug=dict(no="sovepose-temperatur", en="sleeping-bag-ratings"),
   no=dict(title="Sovepose: slik leser du temperaturmerkingen",
    lead="Soveposer merkes med tre temperaturer. Bare én av dem bør du planlegge etter.",
    short=["Planlegg etter komforttemperaturen.", "Ekstremtemperaturen handler om overlevelse, ikke søvn.", "Underlaget betyr like mye som posen."],
