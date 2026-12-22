@@ -57,17 +57,17 @@ SEO = {
   no=("Tursko vinter: 6 beste til kulde og is | Nordic Trail Gear", "Tursko til vinter: vi sammenligner seks vintersko og -støvler til aktiv tur, kulde og glatt is. Dette skiller dem, med isolasjon, vekt og pigger."),
   en=("Best winter hiking shoes: cold and ice | Nordic Trail Gear", "We compare six winter hiking shoes and boots for active trips, hard cold and icy trails: what sets them apart, with insulation, weight and studs.")),
 "ullundertoy-forklart": dict(
-  no=("Ullundertøy: tykkelse, merino og vask | Nordic Trail Gear", "Ullundertøy forklart: hva g/m² betyr, hvorfor merino ikke klør, ren ull eller blanding med polyamid, netting, passform og hvordan du vasker ull riktig."),
+  no=("Ullundertøy: hvilken tykkelse? g/m² | Nordic Trail Gear", "Ullundertøy forklart: hva g/m² betyr, hvorfor merino ikke klør, ren ull eller blanding med polyamid, netting, passform og hvordan du vasker ull riktig."),
   en=("Wool base layers: weight, merino, care | Nordic Trail Gear", "Wool base layers explained: what g/m² means, why merino does not itch, pure wool or nylon blends, mesh, fit, and how to wash wool the right way.")),
 "isfiskeutstyr-nybegynnere": dict(
   no=('Isfiskeutstyr for nybegynnere: 5 valg | Nordic Trail Gear', 'Isfiskeutstyr for nybegynnere: vi sammenligner isbor, pimpelsett, balansepilk, isøse og ispigger. Hvilken borstørrelse du trenger, og hva du bør kjøpe først.'),
   en=('Ice fishing gear for beginners: 5 picks | Nordic Trail Gear', 'Ice fishing gear for beginners: we compare augers, jigging sets, balance jigs, ice scoops and ice picks. Which auger size you need, and what to buy first.')),
 "dunjakke-forklart": dict(
   no=("Dunjakke: fyllkraft, fyllvekt og vask | Nordic Trail Gear", "Dunjakke forklart: hva fyllkraft (cuin) betyr, hvorfor fyllvekten avgjør varmen, 90/10 eller 80/20, dun eller syntetisk i fukt, og hvordan du vasker dun."),
-  en=("Down jackets explained: fill power, care | Nordic Trail Gear", "Down jackets explained: what fill power means, why fill weight decides warmth, 90/10 or 80/20, down or synthetic in the wet, and how to wash down.")),
+  en=("Down fill power explained: 600 vs 800 | Nordic Trail Gear", "Down fill power explained: what 600, 700 and 800 cuin mean, why fill weight decides warmth, 90/10 vs 80/20, down vs synthetic and how to wash down.")),
 "beste-ullundertoy-vinter": dict(
   no=('Beste ullundertøy til vinter: 6 valg | Nordic Trail Gear', 'Beste ullundertøy til vinter: vi sammenligner seks trøyer og longs i merino og ullfrotté, tynne til aktive turer og tykke til isfiske og stillesitting.'),
-  en=('Wool base layers for winter: 6 picks | Nordic Trail Gear', 'Best wool base layers for winter: we compare six merino and wool-terry tops and long johns, from light ones for active trips to heavy ones for sitting still.')),
+  en=('Best wool base layers for winter, by weight | Nordic Trail Gear', 'Best wool base layers for winter: which weight you need (150, 250 or 400 g/m²) and six merino and wool-terry picks, from active trips to ice fishing.')),
 "hvor-tykk-ma-isen-vaere": dict(
   no=("Hvor tykk må isen være? Tall og istyper | Nordic Trail Gear", "Hvor tykk må isen være? Minst 10 cm stålis for én person, mer for grupper og snøscooter. Slik skiller du stålis, sørpeis og våris, og slik måler du isen."),
   en=("How thick must ice be to walk on? | Nordic Trail Gear", "How thick must ice be? At least 10 cm of black ice for one person, more for groups and snowmobiles. Black, slush and spring ice, and how to measure it.")),
