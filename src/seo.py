@@ -101,4 +101,7 @@ SEO = {
 "klaer-fjelltur-vinter": dict(
   no=("Fjelltur klær vinter: fra topp til tå | Nordic Trail Gear", "Fjelltur om vinteren: hva du har på deg, fra ullundertøy og mellomlag til vindtett anorakk, lue, votter og sokker. Og hvorfor bomull gjør deg kald."),
   en=("What to wear winter hiking: head to toe | Nordic Trail Gear", "What to wear on a winter mountain hike: wool base layers, mid layers, a windproof anorak, hat, mittens and socks. And why cotton makes you cold.")),
+"beste-turstovler": dict(
+  no=("Beste turstøvler: 5 valg til fjellet | Nordic Trail Gear", "Beste turstøvler: vi sammenligner fem støvler, fra en lett støvel på 440 g til skinnstøvler med Vibram-såle og en gummistøvel uten membran for våt myr."),
+  en=("Best hiking boots: 5 picks | Nordic Trail Gear", "Best hiking boots: we compare five boots, from a light 440 g boot to leather boots with Vibram soles and a rubber-and-leather boot for wet bogs.")),
 }
