@@ -104,4 +104,7 @@ SEO = {
 "beste-turstovler": dict(
   no=("Beste turstøvler: 5 valg til fjellet | Nordic Trail Gear", "Beste turstøvler: vi sammenligner fem støvler, fra en lett støvel på 440 g til skinnstøvler med Vibram-såle og en gummistøvel uten membran for våt myr."),
   en=("Best hiking boots: 5 picks | Nordic Trail Gear", "Best hiking boots: we compare five boots, from a light 440 g boot to leather boots with Vibram soles and a rubber-and-leather boot for wet bogs.")),
+"frostskader-pa-tur": dict(
+  no=("Frostskader på tur: slik unngår du dem | Nordic Trail Gear", "Slik unngår du frostskader på vintertur: tidlige tegn, hva som øker risikoen, vaner med klær og pauser, og førstehjelpen helsemyndighetene beskriver."),
+  en=("Frostbite on the trail: how to avoid it | Nordic Trail Gear", "How to prevent frostbite on winter hikes: early signs, what raises the risk, habits with clothing and breaks, and the first aid health authorities describe.")),
 }
