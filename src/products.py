@@ -864,6 +864,10 @@ PRODUCTS = {
           img="https://www.fjellsport.no/assets/blobs/l47754200-0-gho-x-ultra-5-mid-gtxblack-asphalt-castlerock-8638cdc840.jpeg", price="1 395 kr", checked="2026-12-22",
           pick={"no": "Lettest og rimeligst", "en": "Lightest and cheapest"}, spec={"no": "440 g per sko", "en": "440 g per shoe"}),
     ],
+    "frostskader-pa-tur": [
+        P("outnorth", "https://www.outnorth.com/no/varemerker/woolpower/woolpower-socks-pine-green", "Woolpower Socks 600", "Tykke frottésokker i 60 % merinoull, 39 % polyamid og 1 % elastan, laget i Sverige. Produsenten lager dem for svært kalde forhold og rolig aktivitet, som isfiske og jakt.", say=("note", "Har 56 kundeomtaler hos Outnorth."), img="https://www.fjellsport.no/assets/blobs/woolpower-socks-600-pine-green-2414457715.jpeg", price="319 kr", checked="2026-12-23"),
+        P("outnorth", "https://www.outnorth.com/no/varemerker/lifesystems/lifesystems-handvarmere-oppladdbar-black", "Lifesystems Rechargeable Hand Warmer", "Oppladbar håndvarmer med 5200 mAh batteri og fire varmetrinn på omtrent 40–50 °C. Gir 3–6 timer varme, veier 141 g og kan lade telefonen som en powerbank.", img="https://www.fjellsport.no/assets/blobs/lifesystems-rechargeable-hand-warmer-black-611d22b4a1.jpeg", price="789 kr", checked="2026-12-23"),
+    ],
 }
 
 
