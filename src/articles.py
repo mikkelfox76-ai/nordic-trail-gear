@@ -16,7 +16,7 @@ ARTS = [
          ("Cold", "Cold batteries deliver less power but recover when they warm up. Do not recharge the power bank itself while it is freezing cold. Warm it first."),
          ("Weight", "More capacity means more weight. A small power bank is often enough for a weekend, while a long trip off the grid needs more, or a solar panel as well."),
          ("Ports", "USB-C with fast charging saves time. Check that the power bank supports the same charging standard as your phone and headlamp.")])),
- dict(cat=2, slug=dict(no="gps-klokke-tur", en="gps-watch-hiking"),
+ dict(cat=2, img="gps-klokke-vinter", slug=dict(no="gps-klokke-tur", en="gps-watch-hiking"),
   no=dict(title="GPS-klokke til tur: dette bør du se etter",
    lead="En GPS-klokke kan vise vei, logge turen og varsle om vær. Disse egenskapene betyr mest når du er langt fra folk.",
    short=["Se på batteritiden i GPS-modus, ikke i klokkemodus.", "Knapper fungerer bedre enn berøringsskjerm med hansker og i regn.", "Klokka erstatter ikke kart og kompass."],
