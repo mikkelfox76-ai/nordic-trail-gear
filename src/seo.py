@@ -107,4 +107,7 @@ SEO = {
 "frostskader-pa-tur": dict(
   no=("Frostskader på tur: slik unngår du dem | Nordic Trail Gear", "Slik unngår du frostskader på vintertur: tidlige tegn, hva som øker risikoen, vaner med klær og pauser, og førstehjelpen helsemyndighetene beskriver."),
   en=("Frostbite on the trail: how to avoid it | Nordic Trail Gear", "How to prevent frostbite on winter hikes: early signs, what raises the risk, habits with clothing and breaks, and the first aid health authorities describe.")),
+"beste-brenner-vintertur": dict(
+  no=("Beste brenner til vintertur: 5 brennere | Nordic Trail Gear", "Beste brenner til vintertur: multifuel med pumpe for sterk kulde, gassbrenner med slange til dagsturen. Effekt, vekt og koketid for fem brennere."),
+  en=("Best stove for winter camping: 5 stoves | Nordic Trail Gear", "Best stove for winter camping: multi-fuel with a pump for deep cold, a remote-canister gas stove for day trips. Output, weight and boil time for five stoves.")),
 }
