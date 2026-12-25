@@ -110,4 +110,7 @@ SEO = {
 "beste-brenner-vintertur": dict(
   no=("Beste brenner til vintertur: 5 brennere | Nordic Trail Gear", "Beste brenner til vintertur: multifuel med pumpe for sterk kulde, gassbrenner med slange til dagsturen. Effekt, vekt og koketid for fem brennere."),
   en=("Best stove for winter camping: 5 stoves | Nordic Trail Gear", "Best stove for winter camping: multi-fuel with a pump for deep cold, a remote-canister gas stove for day trips. Output, weight and boil time for five stoves.")),
+"fjellski-eller-turski": dict(
+  no=("Fjellski eller turski: slik velger du | Nordic Trail Gear", "Fjellski eller turski? Slik velger du etter hvor du går: bredde, innsving, stålkant, feste, spenn og lengde, og hvilken sko og binding som passer."),
+  en=("Mountain or touring skis: how to choose | Nordic Trail Gear", "Mountain skis or light touring skis? How to choose by where you ski: width, sidecut, steel edges, grip, camber and length, plus the right boots and bindings.")),
 }
