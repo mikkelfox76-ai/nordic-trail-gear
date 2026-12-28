@@ -113,4 +113,7 @@ SEO = {
 "fjellski-eller-turski": dict(
   no=("Fjellski eller turski: slik velger du | Nordic Trail Gear", "Fjellski eller turski? Slik velger du etter hvor du går: bredde, innsving, stålkant, feste, spenn og lengde, og hvilken sko og binding som passer."),
   en=("Mountain or touring skis: how to choose | Nordic Trail Gear", "Mountain skis or light touring skis? How to choose by where you ski: width, sidecut, steel edges, grip, camber and length, plus the right boots and bindings.")),
+"beste-liggeunderlag-vinter": dict(
+  no=("R-verdi liggeunderlag: beste til vinter | Nordic Trail Gear", "R-verdi og liggeunderlag til vinter: fem underlag fra R 2 til 9,7 sammenlignet, hvor mye du trenger på snø, og hvorfor skum under madrassen lønner seg."),
+  en=("Best sleeping pad for winter: 5 compared | Nordic Trail Gear", "Best sleeping pad for winter: five pads from R 2 to 9.7 compared, how much R-value you need on snow, and why a foam pad under your air mat pays off.")),
 }
