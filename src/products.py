@@ -21,6 +21,7 @@ SHOPS = {
     # Awin shops: {url} = the full product URL, URL-encoded. Add a shop here only when it shows as "Joined" in Awin.
     "outnorth": dict(name="Outnorth", link=AWIN.format(mid=18620), langs=["no"]),
     "db": dict(name="Db", link=AWIN.format(mid=109844), langs=["no"]),
+    "hellyhansen": dict(name="Helly Hansen", link=AWIN.format(mid=30745), langs=["no"]),
 }
 
 # Products shown only in the shop (not under a guide): key -> heading per language. Their clickref is "<key>-<lang>".
@@ -133,6 +134,15 @@ PRODUCTS = {
           ("review", "Packstack fant dem varme, myke og flinke til å holde lukt borte på flerdagsturer. Noen eiere melder om lo og slitasje etter noen måneder."),
           ("Packstack", "https://www.packstack.io/reviews/clothing/icebreaker-merino-260-tech-thermal-leggings"),
           img="https://www.outnorth.com/assets/blobs/icebreaker-men-s-merino-260-tech-thermal-leggings-black-00e888327c.jpeg", checked="2026-12-28", price="1 249 kr"),
+        P("hellyhansen", "https://www.hellyhansen.com/en_no/lifa-merino-midweight-crew-49364", "Helly Hansen LIFA Merino Midweight Crew (herre)",
+          "Tolags ullundertrøye: LIFA-fiber innerst som transporterer fukt bort fra huden, og merinoull utenpå som isolerer. 57 % merinoull og 43 % polypropylen, tett passform og flate sømmer.",
+          ("review", "Advnture fant at den klør ikke, puster godt, tørker raskt og passer til både fjelltur, ski og seiling, og mente den gir mye for prisen. Eneste minus var at den mangler tommelløkker."),
+          ("Advnture", "https://www.advnture.com/reviews/HH-lifa-midweight-base-layer"),
+          img="https://www.hellyhansen.com/media/catalog/product/4/9/49364_047-1-onbody1.jpg?height=600", price="999 kr", checked="2026-12-28"),
+        P("hellyhansen", "https://www.hellyhansen.com/en_no/lifa-merino-midweight-pant-49366", "Helly Hansen LIFA Merino Midweight Pants (herre)",
+          "Ullunderbukse i samme tolagsoppbygging som trøya, med LIFA innerst og merinoull utenpå, elastisk linning og flate sømmer.",
+          ("buyers", "Får 4,9 av 5 i over 400 kundeomtaler hos Helly Hansen."),
+          img="https://www.hellyhansen.com/media/catalog/product/4/9/49366_494-1-onbody1.jpg?height=600", price="899 kr", checked="2026-12-28"),
     ],
     "tursko-eller-fjellstovler": [
         P("trekkinn", "salomon-quest-5-gore-tex--hiking-boots/142751824", "Salomon Quest 5 GTX",
