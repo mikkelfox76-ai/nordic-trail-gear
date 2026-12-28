@@ -846,7 +846,7 @@ PRODUCTS = {
           "Vindtette knickers i trelags skallstoff med tapede sømmer og PFAS-fri vannavstøtende behandling. Knelange, med justerbart liv og trykknapper nederst på beina.",
           ("note", "Passer til Swix Fjell Anorak og lange ullsokker eller gamasjer. Over ullundertøy blir de et vindtett ytterlag på bena uten å bli for varme i motbakkene."),
           img="https://www.fjellsport.no/assets/blobs/10298-25-10120-main01-c186c39d5e.png", price="1 979 kr", checked="2026-12-28",
-          pick={"no": "Vindtett på bena"}, spec={"no": "Tre lag, tapede sømmer"}),
+          pick={"no": "Vindtett på bena"}, spec={"no": "3 lag, tapede sømmer"}),
         P("outnorth", "https://www.outnorth.com/no/herre/herreklaer/luer-og-hatter-herre/luer-herre/devold-nansen-cap-navy-58", "Devold Nansen Cap",
           "Strikket lue i 100 % ny ull fra norske sauer, uten fôr og uten membran. Mulesingfri ull.",
           ("note", "Ull varmer også når den blir fuktig av svette. Luen er ikke vindtett, så dra hetta over i sterk vind. Har 38 kundeomtaler hos Outnorth."),
