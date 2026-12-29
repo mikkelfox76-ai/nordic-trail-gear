@@ -116,4 +116,7 @@ SEO = {
 "beste-liggeunderlag-vinter": dict(
   no=("R-verdi liggeunderlag: beste til vinter | Nordic Trail Gear", "R-verdi og liggeunderlag til vinter: fem underlag fra R 2 til 9,7 sammenlignet, hvor mye du trenger på snø, og hvorfor skum under madrassen lønner seg."),
   en=("Best sleeping pad for winter: 5 compared | Nordic Trail Gear", "Best sleeping pad for winter: five pads from R 2 to 9.7 compared, how much R-value you need on snow, and why a foam pad under your air mat pays off.")),
+"pakkeliste-telttur-vinter": dict(
+  no=("Telttur pakkeliste for vinteren | Nordic Trail Gear", "Telttur pakkeliste for vinteren: snøplugger og spade, to liggeunderlag, sovepose, brenner og drivstoff til snøsmelting, og vanene som gir en varm natt."),
+  en=("Winter camping packing list | Nordic Trail Gear", "Winter camping packing list: snow stakes and a shovel, two sleeping pads, a warm bag, a stove and fuel for melting snow, and the habits that keep you warm.")),
 }
