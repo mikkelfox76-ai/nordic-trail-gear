@@ -119,4 +119,7 @@ SEO = {
 "pakkeliste-telttur-vinter": dict(
   no=("Telttur pakkeliste for vinteren | Nordic Trail Gear", "Telttur pakkeliste for vinteren: snøplugger og spade, to liggeunderlag, sovepose, brenner og drivstoff til snøsmelting, og vanene som gir en varm natt."),
   en=("Winter camping packing list | Nordic Trail Gear", "Winter camping packing list: snow stakes and a shovel, two sleeping pads, a warm bag, a stove and fuel for melting snow, and the habits that keep you warm.")),
+"beste-sovepose-vinter": dict(
+  no=("Beste sovepose til vinter: 4 poser | Nordic Trail Gear", "Beste sovepose til vinter: fire poser fra -10 til -17 °C komfort sammenlignet, dun mot syntetisk, en modell for kvinner, og hvor stor margin du trenger."),
+  en=("Best sleeping bag for winter: 4 bags | Nordic Trail Gear", "Best sleeping bag for winter: four bags from -10 to -17 °C comfort compared, down vs synthetic, a model for women, and how much margin you need.")),
 }
