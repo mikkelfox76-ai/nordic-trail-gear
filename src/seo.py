@@ -122,4 +122,7 @@ SEO = {
 "beste-sovepose-vinter": dict(
   no=("Beste sovepose til vinter: 4 poser | Nordic Trail Gear", "Beste sovepose til vinter: fire poser fra -10 til -17 °C komfort sammenlignet, dun mot syntetisk, en modell for kvinner, og hvor stor margin du trenger."),
   en=("Best sleeping bag for winter: 4 bags | Nordic Trail Gear", "Best sleeping bag for winter: four bags from -10 to -17 °C comfort compared, down vs synthetic, a model for women, and how much margin you need.")),
+"pakkeliste-jakt": dict(
+  no=("Pakkeliste jakt: dette skal i jaktsekken | Nordic Trail Gear", "Pakkeliste til jakt: jegeravgiftskort og jaktkort, klær i lag, kart, hodelykt og førstehjelp, kniv til vilthåndtering og utstyret hunden trenger."),
+  en=("Hunting packing list: what to bring | Nordic Trail Gear", "Hunting packing list: hunting fee card and permit, layered clothing, map, headlamp and first aid, a knife for game care and the gear your dog needs.")),
 }
