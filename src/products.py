@@ -917,6 +917,10 @@ PRODUCTS = {
         P("outnorth", "https://www.outnorth.com/no/turutstyr/telt-sove/soveposer/syntetiske-soveposer/mammut-women-s-protect-fiber-bag--21c-renaissance-FS575297", "Mammut Women's Protect Fiber Bag -21C", "Syntetisk vinterpose med passform for kvinner, for kroppslengde opp til 180 cm (M). Mammut oppgir komfort -13 °C, grense -21 °C, ekstrem -44 °C og 2382 g uten pakkpose.", img="https://www.fjellsport.no/assets/blobs/2410-03320-6376-main-8896664156.jpeg", price="3 195 kr", checked="2026-12-30", pick={"no": "Best for kvinner", "en": "Best for women"}, spec={"no": "Komfort -13 °C, 2382 g", "en": "Comfort -13 °C, 2382 g"}),
         P("outnorth", "https://www.outnorth.com/no/turutstyr/telt-sove/soveposer/dunsoveposer/sydvang-austfjell-down-sleepingbag-10c-black-358-0743", "Sydvang Austfjell Down -10°C", "Dunpose fra Outnorths eget merke med 90/10 andedun (RDS). Outnorth oppgir komfort -10 °C, -14 °C for menn og ekstrem -29 °C, 2000 g og kroppslengde opp til 190 cm.", say=("note", "Har 3 kundeomtaler hos Outnorth."), img="https://www.fjellsport.no/assets/blobs/sydvang-austfjell-down-sleepingbag-10-c-black-d939c20270.jpeg", price="3 999 kr", checked="2026-12-30", pick={"no": "Rimeligst dun", "en": "Best-value down"}, spec={"no": "Komfort -10 °C, 2000 g", "en": "Comfort -10 °C, 2000 g"}),
     ],
+    "pakkeliste-jakt": [
+        P("outnorth", "https://www.outnorth.com/no/varemerker/mora/kansbol-48852-P200-9983", "Mora Kansbol", "Allsidig kniv i rustfritt stål med 109 mm blad, 2,5 mm tykt. 226 mm lang og 134 g.", say=("note", "Har 63 kundeomtaler hos Outnorth."), img="https://www.fjellsport.no/assets/blobs/morakniv-kansbol-onecolour-ececbd145e.jpeg", price="381 kr", checked="2026-12-31"),
+        P("outnorth", "https://www.outnorth.com/no/varemerker/harkila/harkila-pro-shooter-handske-green", "Härkila Pro Shooter Gloves", "Vindtette og pustende jakthansker i fleece med skinn i håndflaten, DWR-behandling og lange strikkede mansjetter.", say=("note", "Har 2 kundeomtaler hos Outnorth."), img="https://www.fjellsport.no/assets/blobs/pro-shooter-gloves-190100231-827101acf6.jpeg", price="849 kr", checked="2026-12-31"),
+    ],
 }
 
 
