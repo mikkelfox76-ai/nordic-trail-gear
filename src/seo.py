@@ -125,4 +125,8 @@ SEO = {
 "pakkeliste-jakt": dict(
   no=("Pakkeliste jakt: dette skal i jaktsekken | Nordic Trail Gear", "Pakkeliste til jakt: jegeravgiftskort og jaktkort, klær i lag, kart, hodelykt og førstehjelp, kniv til vilthåndtering og utstyret hunden trenger."),
   en=("Hunting packing list: what to bring | Nordic Trail Gear", "Hunting packing list: hunting fee card and permit, layered clothing, map, headlamp and first aid, a knife for game care and the gear your dog needs.")),
+"beste-brodder": dict(
+  no=("Beste brodder til by, sti og tur | Nordic Trail Gear", "Vi sammenligner brodder til fortau, isete stier og vintertur: piggenes lengde og antall, størrelse og når du trenger stegjern i stedet."),
+  en=("Best ice cleats for town and trail | Nordic Trail Gear", "We compare ice cleats for pavements, icy trails and winter hikes: spike length and number, sizing and when you need crampons instead."),
+  ),
 }
